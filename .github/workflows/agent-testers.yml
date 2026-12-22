@@ -154,6 +154,10 @@ jobs:
         with: { distribution: temurin, java-version: "17" }
       - uses: gradle/actions/setup-gradle@v4   # Gradle cache between runs
         with: { cache-read-only: false }
+      # Our app shrinks its release build (R8), which ran out of the 2 GB in the project and then hung until the time limit.
+      # The user-level file wins over the project one; ExitOnOutOfMemoryError makes it fail at once instead of hanging.
+      - name: More memory for Gradle
+        run: mkdir -p ~/.gradle && echo "org.gradle.jvmargs=-Xmx6g -XX:MaxMetaspaceSize=1g -XX:+ExitOnOutOfMemoryError" >> ~/.gradle/gradle.properties
       - uses: actions/cache@v4
         with:
           path: ~/.npm
