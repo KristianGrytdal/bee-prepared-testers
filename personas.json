@@ -214,5 +214,41 @@
     "locale": "en-IN",
     "geo": [12.9716, 77.5946],
     "device": {"name": "Galaxy S24, Chrome (Chromium)", "emulate": "Galaxy S24", "theme": "light", "increase_contrast": true}
+  },
+  {
+    "id": "ingrid",
+    "platform": "ios",
+    "profile": "Retired teacher, 72, reads Norwegian, the largest accessibility text on a small iPhone. Careful: reads every word before tapping.",
+    "goal": "Set up the household, put aside water and food, and find the nearest public shelter.",
+    "locale": "nb-NO",
+    "geo": [59.9133, 10.739],
+    "device": {"simulator": "iPhone SE (3rd generation)", "ios": 18, "text_size": "accessibility-extra-extra-extra-large", "theme": "light", "increase_contrast": true, "reduce_motion": true}
+  },
+  {
+    "id": "per",
+    "platform": "ios",
+    "profile": "Father of two, 41, uses the family iPad in Norwegian, in dark mode.",
+    "goal": "Fill in the crisis plan and the preparedness list, then look over the storage on the big screen.",
+    "locale": "nb-NO",
+    "geo": [60.3929, 5.3241],
+    "device": {"simulator": "iPad Pro 13-inch (M4)", "ios": 18, "text_size": "large", "theme": "dark"}
+  },
+  {
+    "id": "olav",
+    "platform": "android",
+    "profile": "Retired farmer, 78, low vision, Android's largest font size (200 %), dark mode. Slow and patient.",
+    "goal": "Add water and food, put them in spots in the house, move one to another spot, and take one out.",
+    "locale": "nb-NO",
+    "geo": [63.4305, 10.3951],
+    "device": {"name": "Pixel 7, Android 14, 200% font", "profile": "pixel_7", "android_api": 34, "font_scale": 2, "theme": "dark", "increase_contrast": true}
+  },
+  {
+    "id": "sara",
+    "platform": "android",
+    "profile": "Student, 24, in a hurry, reads English, normal text.",
+    "goal": "Find what to do when the sirens sound, and the nearest shelters, as fast as possible.",
+    "locale": "en-GB",
+    "geo": [59.9133, 10.739],
+    "device": {"name": "Pixel 6, Android 14", "profile": "pixel_6", "android_api": 34, "font_scale": 1, "theme": "light"}
   }
 ]
