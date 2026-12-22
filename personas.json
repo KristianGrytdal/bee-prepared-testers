@@ -5,8 +5,17 @@
     "profile": "Retired teacher, 68, low patience with jargon, uses large text.",
     "goal": "Create an account and set up her first item without help.",
     "locale": "en-GB",
-    "geo": [51.5072, -0.1276],
-    "device": {"name": "Small phone, Android 11", "profile": "Nexus 5", "android_api": 30, "font_scale": 1.3, "theme": "light"}
+    "geo": [
+      51.5072,
+      -0.1276
+    ],
+    "device": {
+      "name": "Small phone, Android 11",
+      "profile": "Nexus 5",
+      "android_api": 30,
+      "font_scale": 1.3,
+      "theme": "light"
+    }
   },
   {
     "id": "malik",
@@ -14,8 +23,17 @@
     "profile": "Student, 21, skips every text, taps fast, dark mode everywhere.",
     "goal": "Reach the main feature as fast as possible, skipping optional steps.",
     "locale": "en-US",
-    "geo": [40.7128, -74.006],
-    "device": {"name": "Pixel 7, Android 14", "profile": "pixel_7", "android_api": 34, "font_scale": 1.0, "theme": "dark"}
+    "geo": [
+      40.7128,
+      -74.006
+    ],
+    "device": {
+      "name": "Pixel 7, Android 14",
+      "profile": "pixel_7",
+      "android_api": 34,
+      "font_scale": 1,
+      "theme": "dark"
+    }
   },
   {
     "id": "layla",
@@ -23,8 +41,17 @@
     "profile": "Pharmacist, 39, reads Arabic, expects every screen to flow right to left.",
     "goal": "Do the main task end to end and check that text, icons and arrows are mirrored.",
     "locale": "ar-EG",
-    "geo": [30.0444, 31.2357],
-    "device": {"name": "Pixel 6, Android 13", "profile": "pixel_6", "android_api": 33, "font_scale": 1.15, "theme": "light"}
+    "geo": [
+      30.0444,
+      31.2357
+    ],
+    "device": {
+      "name": "Pixel 6, Android 13",
+      "profile": "pixel_6",
+      "android_api": 33,
+      "font_scale": 1.15,
+      "theme": "light"
+    }
   },
   {
     "id": "kenji",
@@ -32,8 +59,18 @@
     "profile": "Office worker, 29, reads Japanese, uses the app one-handed on the train, flaky connection.",
     "goal": "Finish the main task in short sessions, leaving the app and coming back.",
     "locale": "ja-JP",
-    "geo": [35.6762, 139.6503],
-    "device": {"name": "Pixel 4, Android 11", "profile": "pixel_4", "android_api": 30, "font_scale": 1.0, "theme": "dark", "network": "flaky"}
+    "geo": [
+      35.6762,
+      139.6503
+    ],
+    "device": {
+      "name": "Pixel 4, Android 11",
+      "profile": "pixel_4",
+      "android_api": 30,
+      "font_scale": 1,
+      "theme": "dark",
+      "network": "flaky"
+    }
   },
   {
     "id": "grace",
@@ -41,8 +78,18 @@
     "profile": "Retired nurse, 74, low vision, uses Android's largest font size (200%).",
     "goal": "Read every screen and complete one task without zooming.",
     "locale": "en-US",
-    "geo": [41.8781, -87.6298],
-    "device": {"name": "Pixel 7, Android 14, 200% font", "profile": "pixel_7", "android_api": 34, "font_scale": 2.0, "theme": "light", "increase_contrast": true}
+    "geo": [
+      41.8781,
+      -87.6298
+    ],
+    "device": {
+      "name": "Pixel 7, Android 14, 200% font",
+      "profile": "pixel_7",
+      "android_api": 34,
+      "font_scale": 2,
+      "theme": "light",
+      "increase_contrast": true
+    }
   },
   {
     "id": "lucia",
@@ -50,8 +97,17 @@
     "profile": "Teacher, 47, uses the family tablet, reads Spanish.",
     "goal": "Use the main feature on the big screen and judge whether the layout uses the space.",
     "locale": "es-ES",
-    "geo": [40.4168, -3.7038],
-    "device": {"name": "Pixel Tablet, Android 14", "profile": "pixel_tablet", "android_api": 34, "font_scale": 1.0, "theme": "light"}
+    "geo": [
+      40.4168,
+      -3.7038
+    ],
+    "device": {
+      "name": "Pixel Tablet, Android 14",
+      "profile": "pixel_tablet",
+      "android_api": 34,
+      "font_scale": 1,
+      "theme": "light"
+    }
   },
   {
     "id": "ravi",
@@ -59,8 +115,17 @@
     "profile": "Shop owner, 44, reads Hindi, new to apps, careful with every button.",
     "goal": "Understand what the app is for and finish one task without English.",
     "locale": "hi-IN",
-    "geo": [28.6139, 77.209],
-    "device": {"name": "Small phone, Android 10", "profile": "Nexus 5X", "android_api": 29, "font_scale": 1.15, "theme": "light"}
+    "geo": [
+      28.6139,
+      77.209
+    ],
+    "device": {
+      "name": "Small phone, Android 10",
+      "profile": "Nexus 5X",
+      "android_api": 29,
+      "font_scale": 1.15,
+      "theme": "light"
+    }
   },
   {
     "id": "olga",
@@ -68,8 +133,17 @@
     "profile": "Translator, 36, reads Russian, spots clumsy wording and cut-off labels.",
     "goal": "Go through every settings screen and check that each label fits.",
     "locale": "ru-RU",
-    "geo": [55.7558, 37.6173],
-    "device": {"name": "Pixel 5, Android 12", "profile": "pixel_5", "android_api": 31, "font_scale": 1.0, "theme": "dark"}
+    "geo": [
+      55.7558,
+      37.6173
+    ],
+    "device": {
+      "name": "Pixel 5, Android 12",
+      "profile": "pixel_5",
+      "android_api": 31,
+      "font_scale": 1,
+      "theme": "dark"
+    }
   },
   {
     "id": "felipe",
@@ -77,8 +151,18 @@
     "profile": "Delivery rider, 27, reads Portuguese, red-green color blind, cheap phone, taps fast between deliveries.",
     "goal": "Get to the main feature as fast as possible and use it twice in a row.",
     "locale": "pt-BR",
-    "geo": [-23.5505, -46.6333],
-    "device": {"name": "Pixel 3a, Android 12", "profile": "pixel_3a", "android_api": 31, "font_scale": 1.15, "theme": "light", "color_filter": "deuteranopia"}
+    "geo": [
+      -23.5505,
+      -46.6333
+    ],
+    "device": {
+      "name": "Pixel 3a, Android 12",
+      "profile": "pixel_3a",
+      "android_api": 31,
+      "font_scale": 1.15,
+      "theme": "light",
+      "color_filter": "deuteranopia"
+    }
   },
   {
     "id": "mehmet",
@@ -86,8 +170,17 @@
     "profile": "Engineer, 33, reads Turkish, types names with İ, ş and ğ, tries odd input.",
     "goal": "Fill every text field with Turkish characters, emoji and very long text.",
     "locale": "tr-TR",
-    "geo": [41.0082, 28.9784],
-    "device": {"name": "Pixel 8, Android 15", "profile": "pixel_8", "android_api": 35, "font_scale": 1.0, "theme": "dark"}
+    "geo": [
+      41.0082,
+      28.9784
+    ],
+    "device": {
+      "name": "Pixel 8, Android 15",
+      "profile": "pixel_8",
+      "android_api": 35,
+      "font_scale": 1,
+      "theme": "dark"
+    }
   },
   {
     "id": "clara",
@@ -95,8 +188,16 @@
     "profile": "Designer, 34, notices every misaligned pixel, refuses location access.",
     "goal": "Explore the app and judge whether it is worth paying for.",
     "locale": "fr-FR",
-    "geo": [48.8566, 2.3522],
-    "device": {"simulator": "iPhone SE (3rd generation)", "ios": 18, "text_size": "large", "theme": "light"}
+    "geo": [
+      48.8566,
+      2.3522
+    ],
+    "device": {
+      "simulator": "iPhone SE (3rd generation)",
+      "ios": 18,
+      "text_size": "large",
+      "theme": "light"
+    }
   },
   {
     "id": "jonas",
@@ -104,8 +205,16 @@
     "profile": "Engineer, 45, uses an iPad with a large accessibility text size.",
     "goal": "Complete the main task, then try to break it with odd inputs.",
     "locale": "de-DE",
-    "geo": [52.52, 13.405],
-    "device": {"simulator": "iPad Air 11-inch (M2)", "ios": 18, "text_size": "accessibility-extra-large", "theme": "dark"}
+    "geo": [
+      52.52,
+      13.405
+    ],
+    "device": {
+      "simulator": "iPad Air 11-inch (M2)",
+      "ios": 18,
+      "text_size": "accessibility-extra-large",
+      "theme": "dark"
+    }
   },
   {
     "id": "noah",
@@ -113,8 +222,16 @@
     "profile": "Sales rep, 41, big iPhone, the largest standard text size, always in a hurry.",
     "goal": "Do the main task quickly between two meetings.",
     "locale": "en-US",
-    "geo": [30.2672, -97.7431],
-    "device": {"simulator": "iPhone 16 Pro Max", "ios": 18, "text_size": "extra-extra-extra-large", "theme": "light"}
+    "geo": [
+      30.2672,
+      -97.7431
+    ],
+    "device": {
+      "simulator": "iPhone 16 Pro Max",
+      "ios": 18,
+      "text_size": "extra-extra-extra-large",
+      "theme": "light"
+    }
   },
   {
     "id": "yuki",
@@ -122,8 +239,16 @@
     "profile": "Student, 20, reads Japanese, dark mode, expects a polished app.",
     "goal": "Explore everything and decide whether she would recommend it to a friend.",
     "locale": "ja-JP",
-    "geo": [34.6937, 135.5023],
-    "device": {"simulator": "iPhone 16", "ios": 18, "text_size": "medium", "theme": "dark"}
+    "geo": [
+      34.6937,
+      135.5023
+    ],
+    "device": {
+      "simulator": "iPhone 16",
+      "ios": 18,
+      "text_size": "medium",
+      "theme": "dark"
+    }
   },
   {
     "id": "amira",
@@ -131,8 +256,16 @@
     "profile": "Product manager, 31, reads Arabic, expects a mirrored right-to-left layout.",
     "goal": "Complete the main task and check that navigation, icons and numbers read right to left.",
     "locale": "ar-SA",
-    "geo": [24.7136, 46.6753],
-    "device": {"simulator": "iPhone 16 Pro", "ios": 18, "text_size": "large", "theme": "light"}
+    "geo": [
+      24.7136,
+      46.6753
+    ],
+    "device": {
+      "simulator": "iPhone 16 Pro",
+      "ios": 18,
+      "text_size": "large",
+      "theme": "light"
+    }
   },
   {
     "id": "mateo",
@@ -140,8 +273,16 @@
     "profile": "Musician, 26, reads Spanish, holds an iPad mini in one hand.",
     "goal": "Use the main feature, leave the app in the middle of it, then come back.",
     "locale": "es-MX",
-    "geo": [19.4326, -99.1332],
-    "device": {"simulator": "iPad mini (A17 Pro)", "ios": 18, "text_size": "large", "theme": "light"}
+    "geo": [
+      19.4326,
+      -99.1332
+    ],
+    "device": {
+      "simulator": "iPad mini (A17 Pro)",
+      "ios": 18,
+      "text_size": "large",
+      "theme": "light"
+    }
   },
   {
     "id": "sven",
@@ -149,8 +290,18 @@
     "profile": "Retired engineer, 80, reads Swedish, the largest accessibility text on a small iPhone.",
     "goal": "Complete one task: every button must stay readable and reachable.",
     "locale": "sv-SE",
-    "geo": [59.3293, 18.0686],
-    "device": {"simulator": "iPhone SE (3rd generation)", "ios": 18, "text_size": "accessibility-extra-extra-extra-large", "theme": "dark", "increase_contrast": true, "reduce_motion": true}
+    "geo": [
+      59.3293,
+      18.0686
+    ],
+    "device": {
+      "simulator": "iPhone SE (3rd generation)",
+      "ios": 18,
+      "text_size": "accessibility-extra-extra-extra-large",
+      "theme": "dark",
+      "increase_contrast": true,
+      "reduce_motion": true
+    }
   },
   {
     "id": "giulia",
@@ -158,8 +309,16 @@
     "profile": "Lawyer, 55, reads Italian, larger accessibility text, reads every word.",
     "goal": "Read every screen, including the fine print, and check that no text is cut off.",
     "locale": "it-IT",
-    "geo": [41.9028, 12.4964],
-    "device": {"simulator": "iPhone 16 Plus", "ios": 18, "text_size": "accessibility-medium", "theme": "light"}
+    "geo": [
+      41.9028,
+      12.4964
+    ],
+    "device": {
+      "simulator": "iPhone 16 Plus",
+      "ios": 18,
+      "text_size": "accessibility-medium",
+      "theme": "light"
+    }
   },
   {
     "id": "minjun",
@@ -167,8 +326,16 @@
     "profile": "Architect, 33, reads Korean, big iPad with small text, likes dense layouts.",
     "goal": "Use the app on the big screen and report wasted space or stretched layouts.",
     "locale": "ko-KR",
-    "geo": [37.5665, 126.978],
-    "device": {"simulator": "iPad Pro 13-inch (M4)", "ios": 18, "text_size": "small", "theme": "dark"}
+    "geo": [
+      37.5665,
+      126.978
+    ],
+    "device": {
+      "simulator": "iPad Pro 13-inch (M4)",
+      "ios": 18,
+      "text_size": "small",
+      "theme": "dark"
+    }
   },
   {
     "id": "wei",
@@ -176,8 +343,16 @@
     "profile": "Accountant, 45, reads Simplified Chinese, careful, checks every number.",
     "goal": "Complete the main task and check translations, dates and number formats.",
     "locale": "zh-CN",
-    "geo": [31.2304, 121.4737],
-    "device": {"simulator": "iPhone 16e", "ios": 18, "text_size": "extra-large", "theme": "light"}
+    "geo": [
+      31.2304,
+      121.4737
+    ],
+    "device": {
+      "simulator": "iPhone 16e",
+      "ios": 18,
+      "text_size": "extra-large",
+      "theme": "light"
+    }
   },
   {
     "id": "tom",
@@ -185,8 +360,15 @@
     "profile": "Plumber, 46, checks websites on an old small iPhone between jobs, has little time.",
     "goal": "Find out what the site offers and how to get in touch, in under two minutes.",
     "locale": "en-GB",
-    "geo": [51.5072, -0.1276],
-    "device": {"name": "iPhone SE, Safari (WebKit)", "emulate": "iPhone SE", "theme": "light"}
+    "geo": [
+      51.5072,
+      -0.1276
+    ],
+    "device": {
+      "name": "iPhone SE, Safari (WebKit)",
+      "emulate": "iPhone SE",
+      "theme": "light"
+    }
   },
   {
     "id": "amelie",
@@ -194,8 +376,15 @@
     "profile": "Night nurse, 34, reads French, browses in dark mode with one hand.",
     "goal": "Understand the main offer and compare the options before deciding.",
     "locale": "fr-FR",
-    "geo": [45.764, 4.8357],
-    "device": {"name": "Pixel 7, Chrome (Chromium)", "emulate": "Pixel 7", "theme": "dark"}
+    "geo": [
+      45.764,
+      4.8357
+    ],
+    "device": {
+      "name": "Pixel 7, Chrome (Chromium)",
+      "emulate": "Pixel 7",
+      "theme": "dark"
+    }
   },
   {
     "id": "lena",
@@ -203,8 +392,16 @@
     "profile": "Architect, 52, reads German, gets dizzy from moving pages, reduced motion on.",
     "goal": "Read the main pages fully, legal pages included, and check that nothing moves on its own.",
     "locale": "de-DE",
-    "geo": [52.52, 13.405],
-    "device": {"name": "iPhone 15 Pro Max, Safari (WebKit)", "emulate": "iPhone 15 Pro Max", "theme": "light", "reduce_motion": true}
+    "geo": [
+      52.52,
+      13.405
+    ],
+    "device": {
+      "name": "iPhone 15 Pro Max, Safari (WebKit)",
+      "emulate": "iPhone 15 Pro Max",
+      "theme": "light",
+      "reduce_motion": true
+    }
   },
   {
     "id": "arjun",
@@ -212,8 +409,16 @@
     "profile": "Student, 20, impatient, taps the first thing that looks clickable, increased contrast on.",
     "goal": "Reach the main action of the site as fast as possible and report what slows him down.",
     "locale": "en-IN",
-    "geo": [12.9716, 77.5946],
-    "device": {"name": "Galaxy S24, Chrome (Chromium)", "emulate": "Galaxy S24", "theme": "light", "increase_contrast": true}
+    "geo": [
+      12.9716,
+      77.5946
+    ],
+    "device": {
+      "name": "Galaxy S24, Chrome (Chromium)",
+      "emulate": "Galaxy S24",
+      "theme": "light",
+      "increase_contrast": true
+    }
   },
   {
     "id": "ingrid",
@@ -221,8 +426,18 @@
     "profile": "Retired teacher, 72, reads Norwegian, the largest accessibility text on a small iPhone. Careful: reads every word before tapping.",
     "goal": "Set up the household, put aside water and food, and find the nearest public shelter.",
     "locale": "nb-NO",
-    "geo": [59.9133, 10.739],
-    "device": {"simulator": "iPhone SE (3rd generation)", "ios": 18, "text_size": "accessibility-extra-extra-extra-large", "theme": "light", "increase_contrast": true, "reduce_motion": true}
+    "geo": [
+      59.9133,
+      10.739
+    ],
+    "device": {
+      "simulator": "iPhone SE (3rd generation)",
+      "ios": 18,
+      "text_size": "accessibility-extra-extra-extra-large",
+      "theme": "light",
+      "increase_contrast": true,
+      "reduce_motion": true
+    }
   },
   {
     "id": "per",
@@ -230,8 +445,16 @@
     "profile": "Father of two, 41, uses the family iPad in Norwegian, in dark mode.",
     "goal": "Fill in the crisis plan and the preparedness list, then look over the storage on the big screen.",
     "locale": "nb-NO",
-    "geo": [60.3929, 5.3241],
-    "device": {"simulator": "iPad Pro 13-inch (M4)", "ios": 18, "text_size": "large", "theme": "dark"}
+    "geo": [
+      60.3929,
+      5.3241
+    ],
+    "device": {
+      "simulator": "iPad Pro 13-inch (M4)",
+      "ios": 18,
+      "text_size": "large",
+      "theme": "dark"
+    }
   },
   {
     "id": "olav",
@@ -239,8 +462,18 @@
     "profile": "Retired farmer, 78, low vision, Android's largest font size (200 %), dark mode. Slow and patient.",
     "goal": "Add water and food, put them in spots in the house, move one to another spot, and take one out.",
     "locale": "nb-NO",
-    "geo": [63.4305, 10.3951],
-    "device": {"name": "Pixel 7, Android 14, 200% font", "profile": "pixel_7", "android_api": 34, "font_scale": 2, "theme": "dark", "increase_contrast": true}
+    "geo": [
+      63.4305,
+      10.3951
+    ],
+    "device": {
+      "name": "Pixel 7, Android 14, 200% font",
+      "profile": "pixel_7",
+      "android_api": 34,
+      "font_scale": 2,
+      "theme": "dark",
+      "increase_contrast": true
+    }
   },
   {
     "id": "sara",
@@ -248,7 +481,262 @@
     "profile": "Student, 24, in a hurry, reads English, normal text.",
     "goal": "Find what to do when the sirens sound, and the nearest shelters, as fast as possible.",
     "locale": "en-GB",
-    "geo": [59.9133, 10.739],
-    "device": {"name": "Pixel 6, Android 14", "profile": "pixel_6", "android_api": 34, "font_scale": 1, "theme": "light"}
+    "geo": [
+      59.9133,
+      10.739
+    ],
+    "device": {
+      "name": "Pixel 6, Android 14",
+      "profile": "pixel_6",
+      "android_api": 34,
+      "font_scale": 1,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "astrid",
+    "platform": "android",
+    "profile": "Mother of three, 36, busy, a baby in the house and a dog. Uses the phone with one hand.",
+    "goal": "Set up a household with two adults, a baby, an eight-year-old and a dog, add water, baby food and dog food, then work through Beredskapslista and see whether what it asks for fits this family.",
+    "locale": "nb-NO",
+    "geo": [
+      60.3929,
+      5.3241
+    ],
+    "device": {
+      "name": "Small phone, Android 14",
+      "profile": "small_phone",
+      "android_api": 34,
+      "font_scale": 1,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "torbjorn",
+    "platform": "android",
+    "profile": "Cabin owner, 54, uses a tablet at the kitchen table, mostly held sideways.",
+    "goal": "Buy Pluss, make the cabin a storage place with two spots, add water and food there, move some things from home, and judge the layout both sideways and upright (turn the tablet).",
+    "locale": "nb-NO",
+    "geo": [
+      69.6492,
+      18.9553
+    ],
+    "device": {
+      "name": "Pixel Tablet, Android 14",
+      "profile": "pixel_tablet",
+      "android_api": 34,
+      "font_scale": 1,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "hilde",
+    "platform": "android",
+    "profile": "Retired nurse, 69, slightly larger text, dark mode, reads everything.",
+    "goal": "Fill in the crisis plan with two contacts and a meeting place, read two of the advice topics, and find what to do when the power is out.",
+    "locale": "nb-NO",
+    "geo": [
+      58.97,
+      5.7331
+    ],
+    "device": {
+      "name": "Medium tablet, Android 15",
+      "profile": "medium_tablet",
+      "android_api": 35,
+      "font_scale": 1.3,
+      "theme": "dark"
+    }
+  },
+  {
+    "id": "erik",
+    "platform": "android",
+    "profile": "Engineer, 31, likes gadgets, tries every feature quickly.",
+    "goal": "Buy Pluss, add a second household for his parents, switch between the two, make a shopping list from the suggestions, finish a trip, and look at the trophies and Året vårt.",
+    "locale": "nb-NO",
+    "geo": [
+      59.9133,
+      10.739
+    ],
+    "device": {
+      "name": "Pixel 9 Pro XL, Android 15",
+      "profile": "pixel_9_pro_xl",
+      "android_api": 35,
+      "font_scale": 1,
+      "theme": "dark"
+    }
+  },
+  {
+    "id": "maria",
+    "platform": "android",
+    "profile": "Office worker, 42, moved to Norway from London, organised, uses a folding phone.",
+    "goal": "Add five different foods with dates (one past its date, one going out next week), change one, take one out as eaten and one as thrown out, and go through what is going out.",
+    "locale": "en-GB",
+    "geo": [
+      59.9133,
+      10.739
+    ],
+    "device": {
+      "name": "Pixel Fold, Android 14",
+      "profile": "pixel_fold",
+      "android_api": 34,
+      "font_scale": 1,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "tor",
+    "platform": "android",
+    "profile": "Carpenter, 47, impatient, big thumbs, makes mistakes and presses back a lot.",
+    "goal": "Try to break the forms: wrong and empty values, very long names, back and close halfway, double taps, turning the phone, saying no to location and notifications. Is anything lost, stuck or unclear?",
+    "locale": "nb-NO",
+    "geo": [
+      63.4305,
+      10.3951
+    ],
+    "device": {
+      "name": "Small phone, Android 10",
+      "profile": "Nexus 5X",
+      "android_api": 29,
+      "font_scale": 1.15,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "james",
+    "platform": "android",
+    "profile": "Retired, 66, American living in Norway, takes two medicines a day, reads slowly, larger text.",
+    "goal": "Add himself with two regular medicines, add painkillers and a first aid kit, and find out how long the medicines last and what the app says about it.",
+    "locale": "en-US",
+    "geo": [
+      60.3929,
+      5.3241
+    ],
+    "device": {
+      "name": "Pixel 3a, Android 12",
+      "profile": "pixel_3a",
+      "android_api": 31,
+      "font_scale": 1.3,
+      "theme": "dark"
+    }
+  },
+  {
+    "id": "nora",
+    "platform": "android",
+    "profile": "Student, 22, borrows an old small tablet, normal text.",
+    "goal": "Get from the first screen to a household prepared for one day as fast as possible, following only what the app says to do next. Hold the tablet both ways.",
+    "locale": "nb-NO",
+    "geo": [
+      69.6492,
+      18.9553
+    ],
+    "device": {
+      "name": "Nexus 7, Android 11",
+      "profile": "Nexus 7 2013",
+      "android_api": 30,
+      "font_scale": 1,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "emma",
+    "platform": "ios",
+    "profile": "Project manager, 39, large phone, organised.",
+    "goal": "Fill in the crisis plan with two contacts and a meeting place, share or print it as far as the app allows, and find what to do when the power is out.",
+    "locale": "en-GB",
+    "geo": [
+      59.9133,
+      10.739
+    ],
+    "device": {
+      "simulator": "iPhone 16 Pro Max",
+      "ios": 18,
+      "text_size": "large",
+      "theme": "light"
+    }
+  },
+  {
+    "id": "henrik",
+    "platform": "ios",
+    "profile": "Electrician, 44, impatient, makes mistakes, dark mode.",
+    "goal": "Try to break the forms: wrong and empty values, very long names, closing halfway, double taps, saying no to location and notifications. Is anything lost, stuck or unclear?",
+    "locale": "nb-NO",
+    "geo": [
+      63.4305,
+      10.3951
+    ],
+    "device": {
+      "simulator": "iPhone 16e",
+      "ios": 18,
+      "text_size": "large",
+      "theme": "dark"
+    }
+  },
+  {
+    "id": "oliver",
+    "platform": "ios",
+    "profile": "Father, 41, uses the family iPad mini, slightly larger text.",
+    "goal": "Buy Pluss, make the cabin a storage place with two spots, add water and food there, move some things from home, and drag one thing to another spot.",
+    "locale": "en-US",
+    "geo": [
+      60.3929,
+      5.3241
+    ],
+    "device": {
+      "simulator": "iPad mini (A17 Pro)",
+      "ios": 18,
+      "text_size": "extra-large",
+      "theme": "light"
+    }
+  },
+  {
+    "id": "solveig",
+    "platform": "ios",
+    "profile": "Grandmother, 71, large text on an iPad, looks after a grandchild and a cat.",
+    "goal": "Set up a household with two older adults, a toddler and a cat, add water, food and cat food, then work through Beredskapslista and see whether what it asks for fits this family.",
+    "locale": "nb-NO",
+    "geo": [
+      58.97,
+      5.7331
+    ],
+    "device": {
+      "simulator": "iPad Air 11-inch (M2)",
+      "ios": 18,
+      "text_size": "accessibility-medium",
+      "theme": "light"
+    }
+  },
+  {
+    "id": "magnus",
+    "platform": "ios",
+    "profile": "Designer, 33, notices every misaligned pixel, dark mode.",
+    "goal": "Buy Pluss, add a second household and switch between the two, make a shopping list from the suggestions, try the three styles in light and dark, and judge the look of every screen.",
+    "locale": "nb-NO",
+    "geo": [
+      59.9133,
+      10.739
+    ],
+    "device": {
+      "simulator": "iPhone 16 Pro",
+      "ios": 18,
+      "text_size": "large",
+      "theme": "dark"
+    }
+  },
+  {
+    "id": "lily",
+    "platform": "ios",
+    "profile": "Student nurse, 23, small old iPhone, in a hurry.",
+    "goal": "Find what to do when the sirens sound and the nearest shelter as fast as possible, then add a regular medicine and a person.",
+    "locale": "en-GB",
+    "geo": [
+      60.3929,
+      5.3241
+    ],
+    "device": {
+      "simulator": "iPhone SE (3rd generation)",
+      "ios": 18,
+      "text_size": "large",
+      "theme": "dark"
+    }
   }
 ]

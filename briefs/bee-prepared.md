@@ -20,3 +20,8 @@ Norwegian; quote its text exactly in your report.
   - Husstand: adding a person; Innstillinger: text size, dark mode, reminders.
 - Out of scope, not bugs here: scanning a barcode (needs a real camera), a reminder arriving on its day, printing,
   and sharing a file to another phone. Tapping a shelter opens the phone's map app: come back with back.
+- On an Android phone or tablet you can turn the screen with `adb shell settings put system accelerometer_rotation 0`
+  and `adb shell settings put system user_rotation 1` (0 is upright again). A phone should stay upright; a tablet
+  should turn and fill the screen.
+- Decided already, please do not report: the app is only in Norwegian and English, and water past its date still
+  counts (it is changed for the taste only).
