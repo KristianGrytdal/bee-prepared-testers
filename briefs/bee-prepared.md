@@ -24,14 +24,27 @@ Norwegian; quote its text exactly in your report.
   - Beredskap: Beredskapslista, ticking a task and adding a line's thing.
   - Krise nå? → "Sirenene går" → "Finn nærmeste tilfluktsrom": shelters near where the phone is.
   - Husstand: adding a person; Innstillinger: text size, dark mode, reminders.
-- New in this version, so please try them on the way, and say in the report whether each worked:
-  - The app moved to a new version of the tools it is built with. Look for anything that looks broken or feels slow: the
-    start, sheets opening and closing, typing with the keyboard up, choosing dates, dragging and swiping rows.
-  - From an open form that offers Pluss, go to the Pluss page and back: the form should be there again.
-  - An advice topic or a "Krise nå?" page: scroll down; its title should stay readable at the top.
-  - The same food's kcal on Lager and on Beredskap (with only that food added) should be the same number.
-  - With Pluss: a thing's own extra reminder ("Påminnelser om denne"), and the reminder's time in Innstillinger: are the
-    wheels easy to read, also in dark mode?
+- First of all, right after setting up (and Pluss, if your goal says so), the job with your name on it. Nobody has tried
+  these yet, so give each a real try, take screenshots, and say in the report how it went, step by step. Then your goal.
+  - erik: add a food with a date. Open it again: at the bottom of its form, "Påminnelser om denne", choose an extra reminder
+    and see that it is still chosen when you open it again. Then Innstillinger → the reminders' "Endre": change the day and
+    turn the wheels to 18:45. Are the wheels easy to read in the dark, and is the time you chose the one shown after?
+  - olav: with two spots at home, drag a thing by its ≡ badge to the other spot (press, hold about half a second, then move
+    slowly), then swipe a row left and take one out. Did the thing end up where you let go? Do the same with water.
+  - maria: choose dates with the wheels for each food: one past, one next week, one next year. Is the date you turned to the
+    one shown? Change one date and remove one. Then see that Beredskap's "Utløpsdatoer" and its list say the same.
+  - magnus: the phone is dark; in Innstillinger choose "Lys", then look at the clock and battery at the very top on
+    Innstillinger, on Hjem after going back, on another tab, on "Krise nå?" and with a sheet open, in both styles. They
+    should be dark on every light page, and light again with "Mørk". Then a thing's "Påminnelser om denne" and the
+    reminder time's wheels in Innstillinger, in the dark.
+  - lily: the very first screen: wait three seconds without touching it. The first slide should nudge a little to the left
+    and come back to the middle by itself, no text cut at the sides; take screenshots at once and after three seconds.
+    Later, add a food with a date from the wheels, open it again and change the date, then swipe its row left in Storage.
+- New in this version, so please look at them on the way, and say whether each worked:
+  - Two styles to choose between, Bikube and Ren (Pure in English); there used to be a third.
+  - On an iPhone: the chosen tab's name at the bottom should be as easy to read as the others, in both styles, light and dark.
+  - Beredskap: "kcal" should never stand alone on a line under "Mat".
+  - After a shopping trip (Pluss), a food sold by weight ("Havregryn: minst 1 kg") shows that line under its weight field.
 - Out of scope, not bugs here: scanning a barcode (needs a real camera), a reminder arriving on its day, printing,
   and sharing a file to another phone. Tapping a shelter opens the phone's map app: come back with back.
 - On an Android phone or tablet you can turn the screen with `adb shell settings put system accelerometer_rotation 0`
