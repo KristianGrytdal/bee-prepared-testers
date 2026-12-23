@@ -24,6 +24,14 @@ Norwegian; quote its text exactly in your report.
   - Beredskap: Beredskapslista, ticking a task and adding a line's thing.
   - Krise nå? → "Sirenene går" → "Finn nærmeste tilfluktsrom": shelters near where the phone is.
   - Husstand: adding a person; Innstillinger: text size, dark mode, reminders.
+- New in this version, so please try them on the way, and say in the report whether each worked:
+  - The app moved to a new version of the tools it is built with. Look for anything that looks broken or feels slow: the
+    start, sheets opening and closing, typing with the keyboard up, choosing dates, dragging and swiping rows.
+  - From an open form that offers Pluss, go to the Pluss page and back: the form should be there again.
+  - An advice topic or a "Krise nå?" page: scroll down; its title should stay readable at the top.
+  - The same food's kcal on Lager and on Beredskap (with only that food added) should be the same number.
+  - With Pluss: a thing's own extra reminder ("Påminnelser om denne"), and the reminder's time in Innstillinger: are the
+    wheels easy to read, also in dark mode?
 - Out of scope, not bugs here: scanning a barcode (needs a real camera), a reminder arriving on its day, printing,
   and sharing a file to another phone. Tapping a shelter opens the phone's map app: come back with back.
 - On an Android phone or tablet you can turn the screen with `adb shell settings put system accelerometer_rotation 0`
