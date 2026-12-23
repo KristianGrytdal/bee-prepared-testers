@@ -107,6 +107,12 @@ def main(argv=None):
             print(check)
     except Exception:  # the check must never break seeing the screen
         pass
+    try:  # kept with the pictures (encrypted like them): why the app froze or crashed is said only here
+        app_log = adb("logcat", "-d", "ReactNativeJS:V", "ReactNative:V", "unknown:W", "AndroidRuntime:E", "*:S")
+        with open(out / "app-log.txt", "a", encoding="utf-8") as f:
+            f.write(f"=== {nn}\n{app_log}")
+    except Exception:  # must never break seeing the screen
+        pass
     crash = adb("logcat", "-d", "-b", "crash") + adb("logcat", "-d", "AndroidRuntime:E", "ReactNativeJS:E", "ActivityManager:E", "*:S")
     adb("logcat", "-c")
     # ActivityManager is read for one thing: an app that does not respond
