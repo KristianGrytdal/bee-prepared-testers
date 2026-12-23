@@ -24,31 +24,51 @@ Norwegian; quote its text exactly in your report.
   - Beredskap: Beredskapslista, ticking a task and adding a line's thing.
   - Krise nå? → "Sirenene går" → "Finn nærmeste tilfluktsrom": shelters near where the phone is.
   - Husstand: adding a person; Innstillinger: text size, dark mode, reminders.
-- First of all, right after setting up (and Pluss, if your goal says so), the job with your name on it. Nobody has tried
-  these yet, so give each a real try, take screenshots, and say in the report how it went, step by step. Then your goal.
-  - erik: add a food with a date. Open it again: at the bottom of its form, "Påminnelser om denne", choose an extra reminder
-    and see that it is still chosen when you open it again. Then Innstillinger → the reminders' "Endre": change the day and
-    turn the wheels to 18:45. Are the wheels easy to read in the dark, and is the time you chose the one shown after?
-  - olav: with two spots at home, drag a thing by its ≡ badge to the other spot (press, hold about half a second, then move
-    slowly), then swipe a row left and take one out. Did the thing end up where you let go? Do the same with water.
-  - maria: choose dates with the wheels for each food: one past, one next week, one next year. Is the date you turned to the
-    one shown? Change one date and remove one. Then see that Beredskap's "Utløpsdatoer" and its list say the same.
-  - magnus: the phone is dark; in Innstillinger choose "Lys", then look at the clock and battery at the very top on
-    Innstillinger, on Hjem after going back, on another tab, on "Krise nå?" and with a sheet open, in both styles. They
-    should be dark on every light page, and light again with "Mørk". Then a thing's "Påminnelser om denne" and the
-    reminder time's wheels in Innstillinger, in the dark.
-  - lily: the very first screen: wait three seconds without touching it. The first slide should nudge a little to the left
-    and come back to the middle by itself, no text cut at the sides; take screenshots at once and after three seconds.
-    Later, add a food with a date from the wheels, open it again and change the date, then swipe its row left in Storage.
-- New in this version, so please look at them on the way, and say whether each worked:
-  - Two styles to choose between, Bikube and Ren (Pure in English); there used to be a third.
-  - On an iPhone: the chosen tab's name at the bottom should be as easy to read as the others, in both styles, light and dark.
-  - Beredskap: "kcal" should never stand alone on a line under "Mat".
-  - After a shopping trip (Pluss), a food sold by weight ("Havregryn: minst 1 kg") shows that line under its weight field.
-- Out of scope, not bugs here: scanning a barcode (needs a real camera), a reminder arriving on its day, printing,
-  and sharing a file to another phone. Tapping a shelter opens the phone's map app: come back with back.
-- On an Android phone or tablet you can turn the screen with `adb shell settings put system accelerometer_rotation 0`
-  and `adb shell settings put system user_rotation 1` (0 is upright again). A phone should stay upright; a tablet
-  should turn and fill the screen.
+- First of all, right after setting up (and Pluss, if your goal says so), do your goal, then the job with your name on it.
+  Give each a real try, take screenshots, and say in the report how it went, step by step.
+  - torbjorn, per, oliver (tablets sideways): in Storage, tap a row: its form should open on the right, the list still on the
+    left. Change its name without saving, then tap another row: does it ask, and do "Keep editing", "Discard" and "Save" each
+    do what they say? With nothing open, does the right side show what expires first? Turn the tablet with something typed:
+    is it still there? Drag a thing to another spot, and add a food with "+ Legg til", all sideways, with the keyboard up.
+  - hilde, frida, nora, solveig, mia: turn the tablet on each of the four tabs and on Beredskapslista, the crisis plan, the
+    advice, "Krise nå?" and Innstillinger. Two columns sideways, one upright: is anything cut, overlapping, stretched, out of
+    order or strangely empty? Is it clear what to read first?
+  - maria: `adb shell cmd device_state print-states` lists the folding phone's states, and `adb shell cmd device_state state <n>`
+    folds and opens it (`state reset` after). Fold it on Home, in Storage and with a half-filled form open. Closed, it should
+    look like any phone; open, like a small tablet; also turned.
+  - hilde, erik, james (PDF): the crisis plan's last part prints the binder. Choose what to print, press print, and in Android's
+    print window choose "Save as PDF" at the top, then the round PDF button, and save it in Downloads. Then
+    `adb pull "/sdcard/Download/<name>.pdf" results/<persona>/binder.pdf` and Read it (with `pages`, ten at a time). Judge it as
+    the person who will use it on paper in a power cut: is each page's purpose clear, the text large enough, anything cut at
+    the edges, split badly between pages, empty, or in the wrong language? What would you miss? Give the page numbers.
+    Back in the app: does its question about whether it was printed make sense?
+  - emma: the same on the iPhone: the print window's own preview; swipe through its pages, and judge them the same way.
+  - erik, sara (widget): go to the phone's home screen (`adb shell input keyevent KEYCODE_HOME`), press and hold an empty place
+    (`adb shell input swipe X Y X Y 1500`), open Widgets, find Bee Prepared, and put both its widgets out (press and hold, then
+    drag: `adb shell input draganddrop X1 Y1 X2 Y2 2000`). Do they show the same days as the app? Add water in the app, wait a
+    few seconds, and look again. Does a tap open the app? Never more than ten tries at placing them.
+  - tor, sara (no network): `adb shell cmd connectivity airplane-mode enable` (and `disable` after). Everything but the links
+    should work. tor: `adb shell am force-stop no.combwise.lageret` with a form half filled in, then open the app again
+    (`adb shell monkey -p no.combwise.lageret -c android.intent.category.LAUNCHER 1`): what was saved must still be there.
+  - james (app lock): `adb shell locksettings set-pin 1234` gives the test phone a screen lock. Turn on the lock in the app's
+    Settings, close the app by force and open it: it should ask for the phone's lock (type 1234 with `adb shell input text
+    1234` and `adb shell input keyevent 66`). Turn it off after, and `adb shell locksettings clear --old 1234`.
+  - olav, kari, frida: is anything you paid for still locked, or hard to find? Would you say it was worth 79 kr?
+  - sara, kari (sharing): "Del og hent" (Share and receive): how far do you get, and is it clear what the other person gets?
+  - magnus: on light pages the clock and battery at the top should be dark, on dark pages light, on every tab, page and sheet.
+  - ingrid, grace: the largest text. Is any word split in two, any button out of reach, anything one can't scroll to?
+  - astrid, henrik: is anything you were asked for unclear, or asked for twice?
+- New in this version, so please look at it on the way, and say whether each worked:
+  - Tablets: the tabs are down the left side when held sideways (Android), pages have two columns, and Home has two more cards.
+  - A thing in Storage lifts for dragging only after its ≡ has been held for a moment, so scrolling the list never moves one.
+  - A regular medicine with none at home shows as a line in Storage; the add form keeps its place when you go on to Pluss.
+  - A fold opened near the bottom of a form scrolls into view.
+- Out of scope, not bugs here: scanning a barcode (needs a real camera), a reminder arriving on its day, a real printer,
+  and sending a file to another phone. Tapping a shelter opens the phone's map app: come back with back.
+- Android: turn the screen with `adb shell settings put system accelerometer_rotation 0` and `adb shell settings put system
+  user_rotation 1` (0 is back again). A phone should stay upright; a tablet or an open folding phone should turn and fill the
+  screen. iPad: `bash scripts/ios/gesture.sh rotate left` turns it sideways, `rotate right` back; take a new screenshot after.
+- The app's own text size, light or dark, and style (Bikube, or Ren, called Pure in English) are in Innstillinger (Settings,
+  the gear on Home) and in the intro's language and look step.
 - Decided already, please do not report: the app is only in Norwegian and English, and water past its date still
   counts (it is changed for the taste only).

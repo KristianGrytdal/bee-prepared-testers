@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
 # Gestures on the iOS simulator, positions in POINTS (as read on screen.py images).
 #   gesture.sh tap X Y | long-press X Y | swipe X1 Y1 X2 Y2 | scroll down|up
+#   gesture.sh rotate left|right (a tablet turned a quarter)
 #   gesture.sh back (left-edge swipe) | dismiss-sheet | enter | home | open | relaunch | url URL
 set -euo pipefail
 : "${UDID:?UDID missing}" "${APP_ID:?APP_ID missing}"
@@ -19,6 +20,7 @@ case "${1:-}" in
     else axe swipe --start-x $x --start-y $((H / 4)) --end-x $x --end-y $((H * 3 / 4)) --duration 0.5 --udid "$UDID"; fi ;;
   back) size; axe gesture swipe-from-left-edge --screen-width "$W" --screen-height "$H" --udid "$UDID" ;;
   dismiss-sheet) size; axe swipe --start-x $((W / 2)) --start-y $((H / 6)) --end-x $((W / 2)) --end-y $((H * 5 / 6)) --duration 0.6 --udid "$UDID" ;;
+  rotate) case "${2:-left}" in left|right) axe rotate "${2:-left}" --udid "$UDID"; sleep 2 ;; *) echo "rotate left or right"; exit 2 ;; esac ;;
   enter) axe key 40 --udid "$UDID" ;;
   home) axe button home --udid "$UDID" ;;
   open) xcrun simctl launch "$UDID" "$APP_ID" >/dev/null ;;

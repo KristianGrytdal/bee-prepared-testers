@@ -295,7 +295,7 @@ jobs:
       - name: Block analytics and ad hosts
         env: { HOSTS: "${{ inputs.block_hosts }}" }
         run: |
-          sudo apt-get install -y -qq dnsmasq dnsutils >/dev/null 2>&1 || { sudo apt-get update -qq && sudo apt-get install -y -qq dnsmasq dnsutils >/dev/null; }
+          sudo apt-get install -y -qq dnsmasq dnsutils poppler-utils >/dev/null 2>&1 || { sudo apt-get update -qq && sudo apt-get install -y -qq dnsmasq dnsutils poppler-utils >/dev/null; }   # poppler: the agent reads the PDF it printed
           { printf 'listen-address=127.0.0.1\nbind-interfaces\nno-resolv\nserver=8.8.8.8\nserver=1.1.1.1\n'
             for h in $HOSTS; do printf 'address=/%s/0.0.0.0\naddress=/%s/::\n' "$h" "$h"; done; } | sudo tee /etc/dnsmasq.d/block.conf >/dev/null
           sudo systemctl restart dnsmasq

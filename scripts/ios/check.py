@@ -62,6 +62,10 @@ def main():
         t.act(f"type in {field}", "python3", "scripts/ios/type.py", text)
     t.tap("Continue")
     t.tap("Add")
+    # Turned a quarter: is the picture upright and wide, with positions to match?
+    for way in ("left", "right"):
+        tool("bash", "scripts/ios/gesture.sh", "rotate", way)
+        t.look()
     print(f"{t.failed} of the actions failed")
     return 1 if t.failed else 0
 

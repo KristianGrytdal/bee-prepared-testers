@@ -76,11 +76,11 @@
     "id": "grace",
     "platform": "android",
     "profile": "Retired nurse, 74, low vision, uses Android's largest font size (200%).",
-    "goal": "Read every screen and complete one task without zooming.",
+    "goal": "Never buy Pluss. Choose the Pure style. With the largest font, read the crisis pages and two advice topics, change the goal of days, and look at the trophies.",
     "locale": "en-US",
     "geo": [
-      41.8781,
-      -87.6298
+      59.9133,
+      10.739
     ],
     "device": {
       "name": "Pixel 7, Android 14, 200% font",
@@ -424,7 +424,7 @@
     "id": "ingrid",
     "platform": "ios",
     "profile": "Retired teacher, 72, reads Norwegian, the largest accessibility text on a small iPhone. Careful: reads every word before tapping.",
-    "goal": "Set up the household, put aside water and food, and find the nearest public shelter.",
+    "goal": "Never buy Pluss. With the largest text: set up the household, add water and food, open what expires, tick three lines on Beredskapslista, and find the nearest public shelter.",
     "locale": "nb-NO",
     "geo": [
       59.9133,
@@ -443,7 +443,7 @@
     "id": "per",
     "platform": "ios",
     "profile": "Father of two, 41, uses the family iPad in Norwegian, in dark mode.",
-    "goal": "Buy Pluss, fill in the crisis plan and the preparedness list, then look over the storage on the big screen.",
+    "goal": "Buy Pluss. Use the big iPad both ways: make a spot at home, add water and food, and work in Storage sideways with the list and the form side by side. Then fill in the crisis plan and the preparedness list.",
     "locale": "nb-NO",
     "geo": [
       60.3929,
@@ -460,7 +460,7 @@
     "id": "olav",
     "platform": "android",
     "profile": "Retired farmer, 78, low vision, Android's largest font size (200 %), dark mode. Slow and patient.",
-    "goal": "Buy Pluss, add water and food, put them in spots in the house, move one to another spot, and take one out.",
+    "goal": "Buy Pluss. Choose the style Ren. Add the car as a storage place, pack its packing list and the grab bag, and make a shopping list from the suggestions and finish the trip.",
     "locale": "nb-NO",
     "geo": [
       63.4305,
@@ -479,7 +479,7 @@
     "id": "sara",
     "platform": "android",
     "profile": "Student, 24, in a hurry, reads English, normal text.",
-    "goal": "Find what to do when the sirens sound, and the nearest shelters, as fast as possible.",
+    "goal": "Never buy Pluss. With no network, find what to do when the sirens sound and the nearest shelters, as fast as possible. Then put the app's widget on the home screen and share the household's file.",
     "locale": "en-GB",
     "geo": [
       59.9133,
@@ -497,7 +497,7 @@
     "id": "astrid",
     "platform": "android",
     "profile": "Mother of three, 36, busy, a baby in the house and a dog. Uses the phone with one hand.",
-    "goal": "Set up a household with two adults, a baby, an eight-year-old and a dog, add water, baby food and dog food, then work through Beredskapslista and see whether what it asks for fits this family.",
+    "goal": "Never buy Pluss. Set up two adults, a baby, an eight-year-old and a dog, choose the style Ren, add water, baby food and dog food, then work through Beredskapslista and see whether what it asks for fits this family.",
     "locale": "nb-NO",
     "geo": [
       60.3929,
@@ -515,7 +515,7 @@
     "id": "torbjorn",
     "platform": "android",
     "profile": "Cabin owner, 54, uses a tablet at the kitchen table, mostly held sideways.",
-    "goal": "Buy Pluss, make the cabin a storage place with two spots, add water and food there, move some things from home, and judge the layout both sideways and upright (turn the tablet).",
+    "goal": "Buy Pluss. Hold the tablet sideways: make two spots at home, add water and three foods, and work in Storage with the list and the form side by side. Turn the tablet halfway through a form.",
     "locale": "nb-NO",
     "geo": [
       69.6492,
@@ -533,7 +533,7 @@
     "id": "hilde",
     "platform": "android",
     "profile": "Retired nurse, 69, slightly larger text, dark mode, reads everything.",
-    "goal": "Fill in the crisis plan with two contacts and a meeting place, read two of the advice topics, and find what to do when the power is out.",
+    "goal": "Never buy Pluss. Fill in the crisis plan with two contacts and a meeting place, then print the binder to a PDF and judge the pages as someone who will keep them in a drawer for years.",
     "locale": "nb-NO",
     "geo": [
       58.97,
@@ -551,7 +551,7 @@
     "id": "erik",
     "platform": "android",
     "profile": "Engineer, 31, likes gadgets, tries every feature quickly.",
-    "goal": "Buy Pluss, add a second household for his parents, switch between the two, make a shopping list from the suggestions, finish a trip, and look at the trophies and Året vårt.",
+    "goal": "Buy Pluss. Add a second household for his parents and switch between the two, put the app's widget on the phone's home screen, and print the binder with the wallet cards to a PDF.",
     "locale": "nb-NO",
     "geo": [
       59.9133,
@@ -569,7 +569,7 @@
     "id": "maria",
     "platform": "android",
     "profile": "Office worker, 42, moved to Norway from London, organised, uses a folding phone.",
-    "goal": "Add five different foods with dates (one past its date, one going out next week), change one, take one out as eaten and one as thrown out, and go through what is going out.",
+    "goal": "Never buy Pluss. Choose the Pure style. Use the folding phone both open and closed, and close it halfway through adding a food: is anything lost, cut or stretched?",
     "locale": "en-GB",
     "geo": [
       59.9133,
@@ -587,7 +587,7 @@
     "id": "tor",
     "platform": "android",
     "profile": "Carpenter, 47, impatient, big thumbs, makes mistakes and presses back a lot.",
-    "goal": "Try to break the forms: wrong and empty values, very long names, back and close halfway, double taps, turning the phone, saying no to location and notifications. Is anything lost, stuck or unclear?",
+    "goal": "Never buy Pluss. Try to break things: wrong and empty values, very long names, back and close halfway, double taps, turning the phone, no network at all, and the app closed by force in the middle of a form.",
     "locale": "nb-NO",
     "geo": [
       63.4305,
@@ -605,7 +605,7 @@
     "id": "james",
     "platform": "android",
     "profile": "Retired, 66, American living in Norway, takes two medicines a day, reads slowly, larger text.",
-    "goal": "Add himself with two regular medicines, add painkillers and a first aid kit, and find out how long the medicines last and what the app says about it.",
+    "goal": "Never buy Pluss. Add himself with two regular medicines and a first aid kit, find out how long the medicines last, turn on the app lock, and print the medicines page to a PDF.",
     "locale": "en-US",
     "geo": [
       60.3929,
@@ -623,7 +623,7 @@
     "id": "nora",
     "platform": "android",
     "profile": "Student, 22, borrows an old small tablet, normal text.",
-    "goal": "Get from the first screen to a household prepared for one day as fast as possible, following only what the app says to do next. Hold the tablet both ways.",
+    "goal": "Never buy Pluss. Get from the first screen to a household prepared for one day as fast as possible, following only what the app says to do next. Hold the small tablet both ways, also while typing.",
     "locale": "nb-NO",
     "geo": [
       69.6492,
@@ -641,7 +641,7 @@
     "id": "emma",
     "platform": "ios",
     "profile": "Project manager, 39, large phone, organised.",
-    "goal": "Fill in the crisis plan with two contacts and a meeting place, share or print it as far as the app allows, and find what to do when the power is out.",
+    "goal": "Never buy Pluss. Choose the Pure style. Fill in the crisis plan with two contacts and a meeting place, print the binder as far as the phone allows and judge the preview, and find what to do when the power is out.",
     "locale": "en-GB",
     "geo": [
       59.9133,
@@ -658,7 +658,7 @@
     "id": "henrik",
     "platform": "ios",
     "profile": "Electrician, 44, impatient, makes mistakes, dark mode.",
-    "goal": "Try to break the forms: wrong and empty values, very long names, closing halfway, double taps, saying no to location and notifications. Is anything lost, stuck or unclear?",
+    "goal": "Never buy Pluss. Choose the style Ren. Try to break the forms: wrong and empty values, very long names, closing halfway, double taps, no to location and notifications, and the app closed in the middle.",
     "locale": "nb-NO",
     "geo": [
       63.4305,
@@ -675,7 +675,7 @@
     "id": "oliver",
     "platform": "ios",
     "profile": "Father, 41, uses the family iPad mini, slightly larger text.",
-    "goal": "Buy Pluss, make the cabin a storage place with two spots, add water and food there, move some things from home, and drag one thing to another spot.",
+    "goal": "Buy Pluss. Choose the Pure style. On the small iPad, both ways: make the cabin a storage place, add water and food there, move some things from home, and turn the iPad halfway through a form.",
     "locale": "en-US",
     "geo": [
       60.3929,
@@ -692,7 +692,7 @@
     "id": "solveig",
     "platform": "ios",
     "profile": "Grandmother, 71, large text on an iPad, looks after a grandchild and a cat.",
-    "goal": "Set up a household with two older adults, a toddler and a cat, add water, food and cat food, then work through Beredskapslista and see whether what it asks for fits this family.",
+    "goal": "Never buy Pluss. Set up two older adults, a toddler and a cat, add water, food and cat food, then work through Beredskapslista. Hold the iPad both ways.",
     "locale": "nb-NO",
     "geo": [
       58.97,
@@ -709,7 +709,7 @@
     "id": "magnus",
     "platform": "ios",
     "profile": "Designer, 33, notices every misaligned pixel, dark mode.",
-    "goal": "Buy Pluss, add a second household and switch between the two, make a shopping list from the suggestions, try both styles in light and dark, and judge the look of every screen.",
+    "goal": "Buy Pluss. Judge the look of every page in both styles, light and dark; choose dates and the reminder's time on the wheels; add an extra household and switch.",
     "locale": "nb-NO",
     "geo": [
       59.9133,
@@ -736,6 +736,59 @@
       "simulator": "iPhone SE (3rd generation)",
       "ios": 18,
       "text_size": "large",
+      "theme": "dark"
+    }
+  },
+  {
+    "id": "frida",
+    "platform": "android",
+    "profile": "School principal, 58, reading glasses, large text and dark mode on a big tablet, reads English.",
+    "goal": "Buy Pluss. Choose the Pure style and the largest text in the app. Go through every page sideways and upright: Household, the preparedness list, the packing lists, the shopping list, the advice, the trophies and Settings.",
+    "locale": "en-GB",
+    "geo": [
+      59.9133,
+      10.739
+    ],
+    "device": {
+      "name": "Pixel Tablet, Android 15, large text",
+      "profile": "pixel_tablet",
+      "android_api": 35,
+      "font_scale": 1.3,
+      "theme": "dark"
+    }
+  },
+  {
+    "id": "kari",
+    "platform": "android",
+    "profile": "Nurse, 45, works nights, a small phone with slightly larger text, dark mode, reads Norwegian.",
+    "goal": "Buy Pluss. Add five foods with dates (one past, one next week), go through what is going out, set an extra reminder for one, look at Året vårt, and share the crisis plan with a neighbour.",
+    "locale": "nb-NO",
+    "geo": [
+      58.97,
+      5.7331
+    ],
+    "device": {
+      "name": "Small phone, Android 12",
+      "profile": "small_phone",
+      "android_api": 31,
+      "font_scale": 1.15,
+      "theme": "dark"
+    }
+  },
+  {
+    "id": "mia",
+    "platform": "ios",
+    "profile": "Physiotherapist, 37, tired eyes, very large text and dark mode on the family iPad, reads English.",
+    "goal": "Never buy Pluss. Choose the Pure style. With very large text, use Home, Storage, the crisis plan and the advice both ways. Is anything cut, squeezed or out of reach?",
+    "locale": "en-GB",
+    "geo": [
+      60.3929,
+      5.3241
+    ],
+    "device": {
+      "simulator": "iPad Air 11-inch (M2)",
+      "ios": 18,
+      "text_size": "accessibility-extra-large",
       "theme": "dark"
     }
   }
