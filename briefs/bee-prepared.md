@@ -7,8 +7,14 @@ and food). There is no account and no sign-in: everything stays on the phone. Wi
 Norwegian; quote its text exactly in your report.
 
 - First launch: three intro slides (they can be skipped), language and look, then the household (people, pets).
-- Pluss: in this test build "Kjøp" on the Pluss page is a free test purchase. Use it (Innstillinger → Pluss) so
-  the Pluss parts open (storage places and spots, the shopping list, several households).
+- Free or Pluss: your goal decides which version you test, and your report says which one on its first line
+  ("Version: free" or "Version: Pluss").
+  - Your goal says to buy Pluss: do it early (Innstillinger → Pluss). "Kjøp" is a free test purchase in this build. Then
+    use what it opens: storage places and spots, the shopping list, an extra reminder, several households. Is anything
+    you paid for still locked, or still advertised to you?
+  - Otherwise you are someone who will not pay: never buy it. Open at least three things that ask for Pluss (such as a
+    new storage place, help with what to buy, an extra reminder). Is it clear what each gives and what it costs, and easy
+    to get back from? Is anything you need to be safe locked? Do the offers get in the way?
 - Allow location and notifications when the app asks, but try saying no once too, and check that the app then
   says what to do.
 - As your persona, aim for your goal, and look on the way at:
