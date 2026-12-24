@@ -1045,7 +1045,7 @@
     }
   },
   {
-    "id": "tor",
+    "id": "gunnar",
     "platform": "android",
     "profile": "52, gets files from the family by mail and messages, and taps them without thinking much.",
     "goal": "Never buy Pluss. Get a file from the phone into the app by sharing it, with the app closed, open and locked, and try the wrong files too.",

@@ -97,7 +97,7 @@ Norwegian; quote its text exactly in your report.
   or lost? Does the trophy wait for it? Do it once more in the other style, once in dark, once with the largest text, once with the goal set to
   14 and to 30 days. Eat something and add it again: it should not cheer twice for the same day. Then the honest question: does it make you glad,
   is it too much for an app about crises, or too little? (You can't hear the sounds: say nothing of them.)
-- tor (a file by share): in Innstillinger → "Del og hent" save a copy on the phone, in Download. Also `adb push briefs/data/full-home.json
+- gunnar (a file by share): in Innstillinger → "Del og hent" save a copy on the phone, in Download. Also `adb push briefs/data/full-home.json
   /sdcard/Download/fra-kari.json` (an invented household). Then from the phone's own Files app: hold the file, Share, choose Bee Prepared. Do it
   with the app closed by force, with it open on another tab, with a form half filled in, and a second time with the same file. The app should open
   on "Del og hent", say what is in the file and ask before it changes anything; say no once and yes once. Is it clear what will happen, and can
