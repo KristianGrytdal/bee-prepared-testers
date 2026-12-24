@@ -166,6 +166,15 @@ Norwegian; quote its text exactly in your report.
   each job: first start, people and medicines, food, the plan, a shared copy, the shelters, half an hour open. Any bytes at all? `adb logcat -d`: does it write names,
   medicines, phone numbers or places to the phone's log? Which permissions does it ask for (`dumpsys package`), and does it need each? `adb root`, then look in
   /data/data/no.combwise.lageret and /sdcard: is a shared copy, a picture or a PDF left behind after use? Does "Om appen" say it as it is? State facts with numbers.
+  THE ONE QUESTION THIS TIME: last round the app's uid had sent 2,123 bytes and received 7,340, and nobody knew where to. Find out. Before the app has ever run:
+  `adb root`, `adb shell am force-stop no.combwise.lageret`, `adb shell pm clear no.combwise.lageret`, note the uid and its counters (`adb shell dumpsys netstats --poll`, then
+  `detail`), then record everything: `adb shell "nohup tcpdump -i any -s 0 -w /data/local/tmp/all.pcap >/dev/null 2>&1 &"`. Start the app, set it up, and check the counters
+  every few minutes with the time. Then open the add-food form, tap "Skann strekkoden" and close it again, and check once more. Also look for work put off till later:
+  `adb shell dumpsys jobscheduler | grep -B2 -A12 no.combwise.lageret`, and run each such job now: `adb shell cmd jobscheduler run -f no.combwise.lageret <job id>`.
+  When the counter has moved: which hosts? DNS names (`adb shell tcpdump -n -r /data/local/tmp/all.pcap port 53`), the names in the TLS hellos
+  (`adb pull` the file and `strings -n 8` it for googleapis, firebase, expo and so on), and which address the app's uid talked to (`adb shell cat /proc/net/tcp6`, the uid
+  column, sampled in a loop as you start the app). `adb logcat -d | grep -iE "TransportRuntime|CctTransport|Uploader|MLKit|Firebase"` tells what sent it. Put the evidence in the
+  report: time, host, bytes, and which component. Skip the other jobs above except a short look; leave the app open or in the background for the rest of the time.
 - harold (the English): as birgit above, in English. Also dates, amounts and units as an English person writes them, Norwegian words left in by mistake, and names of Norwegian
   things (NRK P1, 116 117, Helsenorge) that a newcomer needs explained in a word or two.
 - ronja (time zones): `adb root`, `adb shell settings put global auto_time_zone 0`, then `adb shell setprop persist.sys.timezone America/Los_Angeles` with `adb shell am broadcast
