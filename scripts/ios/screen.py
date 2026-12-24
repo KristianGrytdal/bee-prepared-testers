@@ -127,6 +127,12 @@ def main(argv=None):
     walk(tree, els)
     img = color_filter.apply(Image.open(raw).convert("RGB"))
     memo = Path(os.environ.get("RUNNER_TEMP", "/tmp")) / "width_points"
+    # Turned on its side, the picture can still be the upright device's: turned back, so positions on it are positions to tap
+    frame = (tree[0] if isinstance(tree, list) and tree else {}).get("frame") or {}
+    if frame.get("width", 0) > frame.get("height", 0) and img.size[0] < img.size[1]:
+        turned = memo.with_name("turned")
+        print("(the picture was turned back)")
+        img = img.rotate(int(turned.read_text()) if turned.exists() else 90, expand=True)
     wpt = resolve_width_points(tree, img.size[0], memo)
     scale = img.size[0] / wpt
     hpt = img.size[1] / scale

@@ -24,7 +24,7 @@ class Tester:
     def look(self):
         self.shots += 1
         self.seen = tool("python3", "scripts/ios/screen.py", self.out, f"{self.shots:02}")
-        print("  " + "\n  ".join(self.seen.strip().splitlines()[1:]))
+        print("  " + "\n  ".join(self.seen.strip().splitlines()))
         return self.seen
 
     def at(self, name):
