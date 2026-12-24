@@ -75,6 +75,9 @@ Norwegian; quote its text exactly in your report.
   app open, in the week after summer time begins (28 March 2027; still 10:00?), and a year on (water to change, power bank to charge).
   On each day look at Home, Beredskap's "Utløpsdatoer", "Se alle datoer", and deal with what is past its date. Is anything a day off?
   Does the app nag, or say too little? What does "Året vårt" (under Trofeer) say in January?
+  Said to be fixed since the last version, so try it well: an app left open (never closed by force) must show the right days on every tab the
+  moment it is back in view on another day, and past midnight while it is on the screen. Opening the app should leave at most one of its
+  reminders in the phone's list, and the reminder's little picture should be a bee.
 - bjorn (a full home): `adb push briefs/data/full-home.json /sdcard/Download/full-home.json` first. In the app: Innstillinger → "Del og hent" →
   bring back from a file (it replaces what is there; six people, two animals, about eighty things in four spots, a cabin and a car, all
   invented). Is everything there? Then live with it: find three given things, use up four, throw out what is past its date, add five
@@ -87,6 +90,9 @@ Norwegian; quote its text exactly in your report.
   app's widget on the home screen, a notification, links straight to its pages (`adb shell am start -a android.intent.action.VIEW -d
   "lageret:///storage"`, also /household, /plan, /settings, /backup, /medicines, /trophies), and coming back after under and over five
   minutes. Report exactly what, if anything, of the household's could be seen, and how. This is our own app and test phone.
+  Said to be fixed since the last version, so try it well: a link to a page that doesn't exist (lageret:///medicines, lageret:///_sitemap,
+  lageret:///x/y), with the app closed by force, open and unlocked, and locked, should lead to the lock and then Hjem, never to an English page
+  about routes. Known already, no need to report again: the picture among the recent apps, and the widget's number.
 - liv (well done!): the test phones have animations off. First `for s in animator_duration_scale transition_animation_scale
   window_animation_scale; do adb shell settings put global $s 1; done`, then force-stop the app and open it. Goal 7 days, one adult: water and
   food for about one day (3 litres, 2 400 kcal), then back to Hjem; then for three days; then past the goal. When a day on Hjem is full, it
@@ -112,6 +118,9 @@ Norwegian; quote its text exactly in your report.
   - "Del og hent" can save a copy on the phone, in a folder one picks. The printed binder's PDF is named after itself and the date.
   - Reminders that are off can be turned on from the bottom of a thing's own form.
   - Innstillinger: what Pluss adds to the reminders, in its own frame.
+  - "Se alle datoer": after "Spist eller brukt" or "Kastet", a line in its place with "Angre".
+  - "Skriv ut beredskapsplanen" in Beredskapslista opens the print sheet at once, its button always in view.
+  - When a regular medicine is what holds the days back, filling it up is among the next steps on Hjem (never named there).
 - In your report, after the score: what would lift it to a 9, and what to a 10? At most three things, the one that would help you the most
   first, each from something you met on the way (screenshot numbers). No wish lists: what would make THIS app a 9 for you.
 - Out of scope, not bugs here: scanning a barcode (needs a real camera), a reminder arriving on its day, a real printer,
