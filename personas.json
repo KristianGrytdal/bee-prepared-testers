@@ -1061,5 +1061,95 @@
       "font_scale": 1.15,
       "theme": "dark"
     }
+  },
+  {
+    "id": "siri",
+    "platform": "android",
+    "profile": "47, busy, taps notifications straight from the lock screen and expects to land on what they are about.",
+    "goal": "Buy Pluss early. Get reminders of every kind, tap each with the app closed, and see whether you land on what it was about.",
+    "locale": "nb-NO",
+    "geo": [
+      63.4305,
+      10.3951
+    ],
+    "device": {
+      "name": "Pixel 7, Android 14, reminders tapped",
+      "profile": "pixel_7",
+      "android_api": 34,
+      "font_scale": 1,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "einar",
+    "platform": "android",
+    "profile": "61, a tablet on the kitchen table, likes things that move nicely.",
+    "goal": "Fill the days to the goal on a tablet, held both ways, in the Ren style, and judge how the app says well done.",
+    "locale": "nb-NO",
+    "geo": [
+      60.3929,
+      5.3241
+    ],
+    "device": {
+      "name": "Pixel Tablet, Android 15, animations on",
+      "profile": "pixel_tablet",
+      "android_api": 35,
+      "font_scale": 1,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "marte",
+    "platform": "android",
+    "profile": "38, shares the storage with a partner who has the app on another phone.",
+    "goal": "Never buy Pluss. Keep one household on two phones with files sent back and forth, both changing things, and see whether anything is lost, doubled or brought back.",
+    "locale": "nb-NO",
+    "geo": [
+      58.97,
+      5.7331
+    ],
+    "device": {
+      "name": "Pixel 7, Android 14, two phones in one",
+      "profile": "pixel_7",
+      "android_api": 34,
+      "font_scale": 1.15,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "sunniva",
+    "platform": "android",
+    "profile": "44, blind, uses a screen reader every day and knows at once when an app was made without one in mind.",
+    "goal": "Never buy Pluss. Do everything from what a screen reader would read out, never from a picture: set up, add food and water with dates, find out what expires, and find help in a crisis.",
+    "locale": "en-GB",
+    "geo": [
+      59.9133,
+      10.739
+    ],
+    "device": {
+      "name": "Pixel 7, Android 15, by ear",
+      "profile": "pixel_7",
+      "android_api": 35,
+      "font_scale": 1,
+      "theme": "dark"
+    }
+  },
+  {
+    "id": "aksel",
+    "platform": "android",
+    "profile": "79, small phone, the largest text there is, unsteady hands.",
+    "goal": "Never buy Pluss. Set the largest text in the app as well, then add food with a date, answer the question about reminders, and get through every popup without losing a button.",
+    "locale": "nb-NO",
+    "geo": [
+      61.1153,
+      10.4662
+    ],
+    "device": {
+      "name": "Small phone, Android 13, large text",
+      "profile": "small_phone",
+      "android_api": 33,
+      "font_scale": 1.5,
+      "theme": "light"
+    }
   }
 ]

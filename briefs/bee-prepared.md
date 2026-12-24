@@ -110,6 +110,29 @@ Norwegian; quote its text exactly in your report.
   it be undone? Then wrong files: a picture, a text file named .json, an empty one, one cut in half (`head -c 5000`), a very large one (20 MB).
   Last, with `adb shell locksettings set-pin 1234` and the app's own lock turned on: close the app and share the file again. Nothing of the
   household's, nor what is in the file, may show before the lock is opened, and the file should still be asked about after.
+- siri (reminders tapped): the clock as for vera above (`adb root`, `auto_time 0`, `adb shell date` and the TIME_SET broadcast; only forwards). To close the app,
+  press Home and then `adb shell am kill no.combwise.lageret`: never `am force-stop`, which also cancels every reminder it has planned. Add a food
+  past its date, one going out in 10 days, a power bank, and say yes to reminders; with Pluss, an extra reminder on one thing. Then set the
+  clock to 09:59 on a Monday, wait (Android may take up to an hour: set it on to 11:00 if nothing comes), open the list of notifications and tap it.
+  What did it say, and where did you land? Past its date or something to charge: "Utløpsdatoer". One thing going out: its form. Several: Lager, what goes
+  out first at the top. Try each kind, each time with the app closed; once with it open on another tab; once with the app's lock on (set a phone
+  code, and it should ask first, then land right); once for a second household. Does back from there lead somewhere sensible? A wrong place is major.
+- einar (well done, on a tablet): as liv above, with animations turned on, but on the tablet, upright and sideways, and in the Ren style (Innstillinger). Turn
+  the tablet in the middle of it once. Does a trophy earned while adding on from Hjem come soon after, and not over something being typed?
+- marte (one household, two phones): the other phone is played by files. Set up two people, ten things in storage with dates, a contact and
+  part of the plan. "Del og hent" → "Lagre en kopi på telefonen" (Documents works, Download may not): that file is what your partner has. Now change
+  things here: eat one, add two, change an amount and a date, remove one, change the contact. Then receive the older file: it should ask to update,
+  not to replace, and keep the newest of each. Is everything right afterwards, thing by thing? Nothing you removed may come back, nothing be
+  doubled. Undo it, and look again. Then `adb push briefs/data/full-home.json` as a file from a stranger's household: is it plain that this one
+  replaces everything? Is it clear to someone who is not technical how two people keep the same storage?
+- sunniva (by ear): never judge from a screenshot. Read `adb shell uiautomator dump` in order, as a screen reader would: each thing's name (content-desc or
+  text), whether it is a button, ticked, chosen or folded. Is the order sensible? Does every button say what it does without the picture around it?
+  Is anything read twice, or as a bare number or sign? After a tap, would you know what happened? When a sheet opens, is what lies under it out of
+  reach? The dump also shows parts hidden from screen readers (the switch drawn at the end of a row in Settings is one: the row has the name), so
+  only call something nameless if nothing beside it has the name.
+- aksel (largest text, small phone): Innstillinger → tekststørrelse → Størst on top of the phone's own. In every popup and sheet, are all the
+  buttons in reach, whole, and with their words not cut? Look well at the question about reminders, the date (Lagre and Avbryt), "Flytt",
+  "Ta ut", the trophy, "Krise nå?" and the print sheet.
 - arne (an old phone): Android 8 is old: does everything draw right, is anything slow, cut or empty? The PDF as for hilde above.
 - New in this version, so please look at it on the way, and say whether each worked:
   - Beredskapslista's groups fold (tap a heading), stay folded the next time, and say how much is in place while folded.
