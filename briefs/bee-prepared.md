@@ -159,6 +159,23 @@ Norwegian; quote its text exactly in your report.
   a medicine, a contact, a thing, some of a thing, all the water; empty a field and save; close a half-filled form every way there is; answer "Kastet" to the wrong thing in
   "Se alle datoer"; untick the checklist; bring in the wrong file (`adb push briefs/data/full-home.json /sdcard/Download/`) and say yes. Each time: were you asked first,
   did the question say what would be lost, and could you get it back (how many taps, and would a man of 71 find the way)? A loss with no warning and no way back is major.
+  Also said to be fixed since: the print sheet's words are whole ("Fyll ut" below them), all three buttons show when you take something out,
+  and adding a date to a single thing opens on the date.
+- yngve (what leaves the phone): this is our own app and test phone. The app says nothing leaves the phone but a barcode's number and links you open. Check it: note the app's
+  uid (`adb shell dumpsys package no.combwise.lageret | grep -m1 userId`) and its traffic (`adb shell dumpsys netstats detail | grep -A3 "uid=<uid>"`) before and after
+  each job: first start, people and medicines, food, the plan, a shared copy, the shelters, half an hour open. Any bytes at all? `adb logcat -d`: does it write names,
+  medicines, phone numbers or places to the phone's log? Which permissions does it ask for (`dumpsys package`), and does it need each? `adb root`, then look in
+  /data/data/no.combwise.lageret and /sdcard: is a shared copy, a picture or a PDF left behind after use? Does "Om appen" say it as it is? State facts with numbers.
+- harold (the English): as birgit above, in English. Also dates, amounts and units as an English person writes them, Norwegian words left in by mistake, and names of Norwegian
+  things (NRK P1, 116 117, Helsenorge) that a newcomer needs explained in a word or two.
+- ronja (time zones): `adb root`, `adb shell settings put global auto_time_zone 0`, then `adb shell setprop persist.sys.timezone America/Los_Angeles` with `adb shell am broadcast
+  -a android.intent.action.TIMEZONE_CHANGED` (also Asia/Tokyo, Pacific/Auckland, Europe/Oslo). Add food going out today, tomorrow and in a week, and an extra reminder. Change
+  zone with the app open, in the background and closed, near midnight on both sides. Does a date ever move by a day? Does "in 7 days" follow the day where you are?
+  When does `adb shell dumpsys alarm | grep -A4 no.combwise.lageret` say the weekly reminder comes: 10:00 where you are, after opening the app there? Are times written as an American reads them?
+- rolf (a full phone): set up, add three things, then fill it: `adb shell df /data`, and `adb shell "dd if=/dev/zero of=/data/local/tmp/fill bs=1M count=<nearly all that is free>"`
+  until under 1 MB is left (then a few more kB, bs=1k). Now add food, change an amount, write in the plan, save a copy on the phone, print to PDF, share the picture from the
+  trophies, close the app by force and open it. Does it say plainly that there is no room, or pretend it was saved? Is anything typed before lost? Does it still open? Remove the file
+  (`rm /data/local/tmp/fill`): is all as it was, and does it work again? Losing what was saved is a blocker.
 - arne (an old phone): Android 8 is old: does everything draw right, is anything slow, cut or empty? The PDF as for hilde above.
 - New in this version, so please look at it on the way, and say whether each worked:
   - A trophy never comes over "Se over" (where a reminder leads), and gives the filled days on Hjem a moment first.
@@ -173,6 +190,7 @@ Norwegian; quote its text exactly in your report.
   - When a regular medicine is what holds the days back, filling it up is among the next steps on Hjem (never named there).
 - In your report, after the score: what would lift it to a 9, and what to a 10? At most three things, the one that would help you the most
   first, each from something you met on the way (screenshot numbers). No wish lists: what would make THIS app a 9 for you.
+- If the app ever stops by itself: `adb logcat -b crash -d > results/<persona>/crash.txt` at once, the whole of it, and say what you did just before.
 - Out of scope, not bugs here: scanning a barcode (needs a real camera), a reminder arriving on its day, a real printer,
   and sending a file to another phone. Tapping a shelter opens the phone's map app: come back with back.
 - Android: turn the screen with `adb shell settings put system accelerometer_rotation 0` and `adb shell settings put system

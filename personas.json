@@ -1241,5 +1241,77 @@
       "font_scale": 1.15,
       "theme": "dark"
     }
+  },
+  {
+    "id": "yngve",
+    "platform": "android",
+    "profile": "39, works with IT security, never believes an app that says nothing leaves the phone.",
+    "goal": "Never buy Pluss. Find out whether the app sends anything out, and what it leaves lying around on the phone.",
+    "locale": "nb-NO",
+    "geo": [
+      59.9133,
+      10.739
+    ],
+    "device": {
+      "name": "Pixel 7, Android 15, privacy",
+      "profile": "pixel_7",
+      "android_api": 35,
+      "font_scale": 1,
+      "theme": "dark"
+    }
+  },
+  {
+    "id": "harold",
+    "platform": "android",
+    "profile": "63, English copy editor living in Bergen, stops at every sentence no English person would write.",
+    "goal": "Never buy Pluss. Read as many of the app's texts as you can in English, and judge them.",
+    "locale": "en-GB",
+    "geo": [
+      60.3929,
+      5.3241
+    ],
+    "device": {
+      "name": "Pixel 7, Android 14, reading English",
+      "profile": "pixel_7",
+      "android_api": 34,
+      "font_scale": 1.15,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "ronja",
+    "platform": "android",
+    "profile": "33, cabin crew, a new time zone every other day, an American phone with a 12-hour clock.",
+    "goal": "Buy Pluss early. Use the app across time zones, and see whether dates and reminders stay right.",
+    "locale": "en-US",
+    "geo": [
+      60.1939,
+      11.1004
+    ],
+    "device": {
+      "name": "Pixel 6, Android 14, time zones",
+      "profile": "pixel_6",
+      "android_api": 34,
+      "font_scale": 1,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "rolf",
+    "platform": "android",
+    "profile": "58, a phone so full of pictures that nothing more fits, never cleans it up.",
+    "goal": "Never buy Pluss. Use the app on a phone with no room left, and see whether anything you typed is lost.",
+    "locale": "nb-NO",
+    "geo": [
+      69.6492,
+      18.9553
+    ],
+    "device": {
+      "name": "Pixel 6, Android 13, a full phone",
+      "profile": "pixel_6",
+      "android_api": 33,
+      "font_scale": 1.15,
+      "theme": "dark"
+    }
   }
 ]
