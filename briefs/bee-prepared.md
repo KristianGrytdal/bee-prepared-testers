@@ -166,7 +166,10 @@ Norwegian; quote its text exactly in your report.
   each job: first start, people and medicines, food, the plan, a shared copy, the shelters, half an hour open. Any bytes at all? `adb logcat -d`: does it write names,
   medicines, phone numbers or places to the phone's log? Which permissions does it ask for (`dumpsys package`), and does it need each? `adb root`, then look in
   /data/data/no.combwise.lageret and /sdcard: is a shared copy, a picture or a PDF left behind after use? Does "Om appen" say it as it is? State facts with numbers.
-  THE ONE QUESTION THIS TIME: last round the app's uid had sent 2,123 bytes and received 7,340, and nobody knew where to. Find out. Before the app has ever run:
+  Also said to be fixed since, so test this first: the sender was Google's ML Kit (firebaselogging.googleapis.com, a job of com.google.android.datatransport). It should now have
+  nowhere to send to. Set up, add food, tap "Skann strekkoden" twice, wait, restart the app, then: is there still a datatransport job (`dumpsys jobscheduler`), anything in
+  `databases/com.google.android.datatransport.events`, a line from TRuntime or CctTransport in logcat, a DNS question for firebaselogging? Run every waiting job by force and look again. Does
+  the app ever stop because of it? And the shared copy: gone from the cache after the next start? How the recording is done, from last round: THE QUESTION THEN: last round the app's uid had sent 2,123 bytes and received 7,340, and nobody knew where to. Find out. Before the app has ever run:
   `adb root`, `adb shell am force-stop no.combwise.lageret`, `adb shell pm clear no.combwise.lageret`, note the uid and its counters (`adb shell dumpsys netstats --poll`, then
   `detail`), then record everything: `adb shell "nohup tcpdump -i any -s 0 -w /data/local/tmp/all.pcap >/dev/null 2>&1 &"`. Start the app, set it up, and check the counters
   every few minutes with the time. Then open the add-food form, tap "Skann strekkoden" and close it again, and check once more. Also look for work put off till later:
@@ -185,6 +188,9 @@ Norwegian; quote its text exactly in your report.
   until under 1 MB is left (then a few more kB, bs=1k). Now add food, change an amount, write in the plan, save a copy on the phone, print to PDF, share the picture from the
   trophies, close the app by force and open it. Does it say plainly that there is no room, or pretend it was saved? Is anything typed before lost? Does it still open? Remove the file
   (`rm /data/local/tmp/fill`): is all as it was, and does it work again? Losing what was saved is a blocker.
+  Said to be fixed since, so test exactly this: with the phone full, saving a contact, an amount or a food keeps the form and says "Telefonen er full"; and the app OPENS on a full
+  phone (last time WorkManager stopped it: "The file system on the device is in a bad state"): try it with `am force-stop` first, five times, also after a restart of the phone.
+  What does it show, does "Krise nå?" work, and are the widgets, the reminders and everything saved in order once there is room again?
 - arne (an old phone): Android 8 is old: does everything draw right, is anything slow, cut or empty? The PDF as for hilde above.
 - New in this version, so please look at it on the way, and say whether each worked:
   - A trophy never comes over "Se over" (where a reminder leads), and gives the filled days on Hjem a moment first.
