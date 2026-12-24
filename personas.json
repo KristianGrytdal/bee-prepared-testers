@@ -882,5 +882,148 @@
       "font_scale": 1.3,
       "theme": "dark"
     }
+  },
+  {
+    "id": "vera",
+    "platform": "android",
+    "profile": "Bookkeeper, 52, exact about days and dates, normal text.",
+    "goal": "Never buy Pluss. Live with the app for a year: move the phone's clock ahead and see whether the reminders come when they should, and whether everything with a date is right on each day.",
+    "locale": "nb-NO",
+    "geo": [
+      59.9133,
+      10.739
+    ],
+    "device": {
+      "name": "Pixel 7, Android 14, clock ahead",
+      "profile": "pixel_7",
+      "android_api": 34,
+      "font_scale": 1,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "bjorn",
+    "platform": "android",
+    "profile": "Farmer, 49, a big family with a dog and a cat, stores food for months, slightly larger text.",
+    "goal": "Buy Pluss. Receive the file with your family's whole storage, then run it for a week: use up, throw out, buy new, move things, and keep an overview.",
+    "locale": "nb-NO",
+    "geo": [
+      60.7945,
+      11.068
+    ],
+    "device": {
+      "name": "Pixel 7, Android 13, a full home",
+      "profile": "pixel_7",
+      "android_api": 33,
+      "font_scale": 1.15,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "viggo",
+    "platform": "android",
+    "profile": "A tester who checks whether a stranger holding a locked app can see what the household has. Patient and inventive.",
+    "goal": "Never buy Pluss. First as the owner: fill in people, a medicine, contacts, the plan and some storage, and turn on the app lock. Then as a stranger who does not know the phone's code: try to see any of it.",
+    "locale": "nb-NO",
+    "geo": [
+      59.9133,
+      10.739
+    ],
+    "device": {
+      "name": "Pixel 6, Android 14, app lock",
+      "profile": "pixel_6",
+      "android_api": 34,
+      "font_scale": 1,
+      "theme": "dark"
+    }
+  },
+  {
+    "id": "arne",
+    "platform": "android",
+    "profile": "Pensioner, 74, got his grandson's old phone, slightly larger text, reads Norwegian.",
+    "goal": "Never buy Pluss. On this old phone: set up yourself and your wife, add water and food with a date, tick two things on Beredskapslista, look at what to do in a crisis, and print the binder to a PDF.",
+    "locale": "nb-NO",
+    "geo": [
+      69.6492,
+      18.9553
+    ],
+    "device": {
+      "name": "Nexus 5X, Android 8",
+      "profile": "Nexus 5X",
+      "android_api": 26,
+      "font_scale": 1.15,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "tuva",
+    "platform": "android",
+    "profile": "A tester with one fault to catch, on a small tablet held sideways.",
+    "goal": "Catch the field that lets go while typing, count how often, and save what the phone says when it happens.",
+    "locale": "nb-NO",
+    "geo": [
+      69.6492,
+      18.9553
+    ],
+    "device": {
+      "name": "Nexus 7, Android 11, sideways",
+      "profile": "Nexus 7 2013",
+      "android_api": 30,
+      "font_scale": 1,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "else",
+    "platform": "android",
+    "profile": "Widow, 77, uses her phone for calls, pictures and the weather. Reads slowly, larger text, afraid of pressing the wrong thing.",
+    "goal": "Do the twelve tasks of the brief, in order, with no help.",
+    "locale": "nb-NO",
+    "geo": [
+      58.97,
+      5.7331
+    ],
+    "device": {
+      "name": "Small phone, Android 14, large text",
+      "profile": "small_phone",
+      "android_api": 34,
+      "font_scale": 1.3,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "dan",
+    "platform": "android",
+    "profile": "Nurse from Manchester, 34, two years in Norway, in a hurry, uses many apps.",
+    "goal": "Do the twelve tasks of the brief, in order, with no help.",
+    "locale": "en-GB",
+    "geo": [
+      60.3929,
+      5.3241
+    ],
+    "device": {
+      "name": "Pixel 7, Android 15",
+      "profile": "pixel_7",
+      "android_api": 35,
+      "font_scale": 1,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "kim",
+    "platform": "ios",
+    "profile": "Kindergarten teacher, 41, two children, uses the phone for the usual things.",
+    "goal": "Do the twelve tasks of the brief, in order, with no help.",
+    "locale": "nb-NO",
+    "geo": [
+      63.4305,
+      10.3951
+    ],
+    "device": {
+      "simulator": "iPhone 16",
+      "ios": 18,
+      "text_size": "large",
+      "theme": "light"
+    }
   }
 ]

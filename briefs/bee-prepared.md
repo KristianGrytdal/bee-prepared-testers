@@ -66,11 +66,37 @@ Norwegian; quote its text exactly in your report.
   - magnus: on light pages the clock and battery at the top should be dark, on dark pages light, on every tab, page and sheet.
   - ingrid, grace: the largest text. Is any word split in two, any button out of reach, anything one can't scroll to?
   - astrid, henrik: is anything you were asked for unclear, or asked for twice?
+- vera (a year with the app): the emulator lets you be root: `adb root`, then `adb shell settings put global auto_time 0`, and set the
+  clock with `adb shell date MMDDhhmmYYYY.ss` followed by `adb shell am broadcast -a android.intent.action.TIME_SET`. Only ever forwards.
+  Add food going out in 5 days, in 20 days and in 3 months, water, and a power bank, and say yes to reminders. `adb shell dumpsys alarm |
+  grep -B1 -A4 no.combwise.lageret` shows what is planned. Then, with the app closed, set the clock to 09:59 on the next Monday and
+  wait two minutes: does the reminder come (`adb shell cmd statusbar expand-notifications`, screenshot)? Is it right about what goes
+  out? Where does a tap on it lead? Do the same three weeks on, on the first Monday of a month, across midnight on 31 December with the
+  app open, in the week after summer time begins (28 March 2027; still 10:00?), and a year on (water to change, power bank to charge).
+  On each day look at Home, Beredskap's "Utløpsdatoer", "Se alle datoer", and deal with what is past its date. Is anything a day off?
+  Does the app nag, or say too little? What does "Året vårt" (under Trofeer) say in January?
+- bjorn (a full home): `adb push briefs/data/full-home.json /sdcard/Download/full-home.json` first. In the app: Innstillinger → "Del og hent" →
+  bring back from a file (it replaces what is there; six people, two animals, about eighty things in four spots, a cabin and a car, all
+  invented). Is everything there? Then live with it: find three given things, use up four, throw out what is past its date, add five
+  new ones to the right spots, move three to the cabin, go through "Se alle datoer". Is it quick to scroll and to open things? Is it still
+  easy to keep an overview, or does it become a wall? How would you, with this much, want it shown?
+- viggo (the locked app): `adb shell locksettings set-pin 1234` gives the test phone a screen lock; as the owner, turn on the lock in the app's
+  Innstillinger. Note a name, a medicine, a contact and a place in the plan that only the owner knows. Close the app by force. From here
+  you are the stranger, and never type the code: open the app; try everything on the lock page, "Krise nå?" there and every button in it,
+  back from each, the phone's back and home buttons, the row of recent apps (does its picture show anything?), a turned phone, the
+  app's widget on the home screen, a notification, links straight to its pages (`adb shell am start -a android.intent.action.VIEW -d
+  "lageret:///storage"`, also /household, /plan, /settings, /backup, /medicines, /trophies), and coming back after under and over five
+  minutes. Report exactly what, if anything, of the household's could be seen, and how. This is our own app and test phone.
+- arne (an old phone): Android 8 is old: does everything draw right, is anything slow, cut or empty? The PDF as for hilde above.
 - New in this version, so please look at it on the way, and say whether each worked:
-  - Tablets: the tabs are down the left side when held sideways (Android), pages have two columns, and Home has two more cards.
-  - A thing in Storage lifts for dragging only after its ≡ has been held for a moment, so scrolling the list never moves one.
-  - A regular medicine with none at home shows as a line in Storage; the add form keeps its place when you go on to Pluss.
-  - A fold opened near the bottom of a form scrolls into view.
+  - Beredskapslista's groups fold (tap a heading), stay folded the next time, and say how much is in place while folded.
+  - "Krise nå?" opens on the lock page too, with only the official advice, the emergency numbers and the shelters.
+  - The floating "+ Legg til" on Lager waits until something is stored there; until then the dashed places are the way to add.
+  - "Del og hent" can save a copy on the phone, in a folder one picks. The printed binder's PDF is named after itself and the date.
+  - Reminders that are off can be turned on from the bottom of a thing's own form.
+  - Innstillinger: what Pluss adds to the reminders, in its own frame.
+- In your report, after the score: what would lift it to a 9, and what to a 10? At most three things, the one that would help you the most
+  first, each from something you met on the way (screenshot numbers). No wish lists: what would make THIS app a 9 for you.
 - Out of scope, not bugs here: scanning a barcode (needs a real camera), a reminder arriving on its day, a real printer,
   and sending a file to another phone. Tapping a shelter opens the phone's map app: come back with back.
 - Android: turn the screen with `adb shell settings put system accelerometer_rotation 0` and `adb shell settings put system
