@@ -87,6 +87,23 @@ Norwegian; quote its text exactly in your report.
   app's widget on the home screen, a notification, links straight to its pages (`adb shell am start -a android.intent.action.VIEW -d
   "lageret:///storage"`, also /household, /plan, /settings, /backup, /medicines, /trophies), and coming back after under and over five
   minutes. Report exactly what, if anything, of the household's could be seen, and how. This is our own app and test phone.
+- liv (well done!): the test phones have animations off. First `for s in animator_duration_scale transition_animation_scale
+  window_animation_scale; do adb shell settings put global $s 1; done`, then force-stop the app and open it. Goal 7 days, one adult: water and
+  food for about one day (3 litres, 2 400 kcal), then back to Hjem; then for three days; then past the goal. When a day on Hjem is full, it
+  should fill up in view as you come back, one after another, with bits of honeycomb thrown up at the goal; a trophy comes in a popup of its
+  own. Each time, record it: `adb shell screenrecord --time-limit 8 /sdcard/a.mp4 &`, go to Hjem, then pull it and take pictures out of it with
+  ffmpeg (10 a second; missing? `sudo apt-get install -y ffmpeg`, else a loop of screencaps) and look at them. Is it clear what happened and why? Does anything jump, flicker, stay behind, or cover what you want to
+  read or tap? Is it over soon enough? Tap things and change tab in the middle of it: does anything go wrong, and is it shown again next time
+  or lost? Does the trophy wait for it? Do it once more in the other style, once in dark, once with the largest text, once with the goal set to
+  14 and to 30 days. Eat something and add it again: it should not cheer twice for the same day. Then the honest question: does it make you glad,
+  is it too much for an app about crises, or too little? (You can't hear the sounds: say nothing of them.)
+- tor (a file by share): in Innstillinger → "Del og hent" save a copy on the phone, in Download. Also `adb push briefs/data/full-home.json
+  /sdcard/Download/fra-kari.json` (an invented household). Then from the phone's own Files app: hold the file, Share, choose Bee Prepared. Do it
+  with the app closed by force, with it open on another tab, with a form half filled in, and a second time with the same file. The app should open
+  on "Del og hent", say what is in the file and ask before it changes anything; say no once and yes once. Is it clear what will happen, and can
+  it be undone? Then wrong files: a picture, a text file named .json, an empty one, one cut in half (`head -c 5000`), a very large one (20 MB).
+  Last, with `adb shell locksettings set-pin 1234` and the app's own lock turned on: close the app and share the file again. Nothing of the
+  household's, nor what is in the file, may show before the lock is opened, and the file should still be asked about after.
 - arne (an old phone): Android 8 is old: does everything draw right, is anything slow, cut or empty? The PDF as for hilde above.
 - New in this version, so please look at it on the way, and say whether each worked:
   - Beredskapslista's groups fold (tap a heading), stay folded the next time, and say how much is in place while folded.

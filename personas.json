@@ -1025,5 +1025,41 @@
       "text_size": "large",
       "theme": "light"
     }
+  },
+  {
+    "id": "liv",
+    "platform": "android",
+    "profile": "34, likes games and a tidy home, and quickly tires of apps that shout.",
+    "goal": "Fill the days from nothing to the goal in small steps, and judge how the app says well done: the days, the wave, the trophies.",
+    "locale": "nb-NO",
+    "geo": [
+      60.3929,
+      5.3241
+    ],
+    "device": {
+      "name": "Pixel 7, Android 15, animations on",
+      "profile": "pixel_7",
+      "android_api": 35,
+      "font_scale": 1,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "tor",
+    "platform": "android",
+    "profile": "52, gets files from the family by mail and messages, and taps them without thinking much.",
+    "goal": "Never buy Pluss. Get a file from the phone into the app by sharing it, with the app closed, open and locked, and try the wrong files too.",
+    "locale": "nb-NO",
+    "geo": [
+      60.3929,
+      5.3241
+    ],
+    "device": {
+      "name": "Pixel 6, Android 14, shared files",
+      "profile": "pixel_6",
+      "android_api": 34,
+      "font_scale": 1.15,
+      "theme": "dark"
+    }
   }
 ]
