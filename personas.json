@@ -1313,5 +1313,8 @@
       "font_scale": 1.15,
       "theme": "dark"
     }
-  }
+  },
+  {"id":"petter","platform":"android","profile":"Ferry mate, 48, always interrupted, an ordinary phone with little memory and battery saver on.","goal":"Never buy Pluss. Fill in the household, food and the crisis plan while being interrupted all the time, and see whether anything typed or saved is ever lost.","locale":"nb-NO","geo":[62.4722,6.1495],"device":{"name":"Small phone, Android 14, interrupted","profile":"small_phone","android_api":34,"font_scale":1.15,"theme":"light"}},
+  {"id":"fatima","platform":"android","profile":"Cleaner, 36, three years in Norway, reads simple Norwegian slowly, her phone is in Arabic.","goal":"Never buy Pluss. Choose Norwegian in the app. Get a family of four ready, and find out what to do when the sirens sound, understanding every word needed.","locale":"ar-EG","geo":[59.9139,10.7522],"device":{"name":"Pixel 6, Android 14, in Arabic","profile":"pixel_6","android_api":34,"font_scale":1,"theme":"light"}},
+  {"id":"signe","platform":"ios","profile":"Flight attendant, 35, often in another time zone, exact.","goal":"Never buy Pluss. See whether dates and reminders stay right across time zones on an iPhone, and whether every failure is said where you can see it.","locale":"nb-NO","geo":[60.1939,11.1004],"device":{"simulator":"iPhone 16","ios":18,"text_size":"large","theme":"dark"}}
 ]

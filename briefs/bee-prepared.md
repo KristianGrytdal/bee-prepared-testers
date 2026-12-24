@@ -191,6 +191,19 @@ Norwegian; quote its text exactly in your report.
   Said to be fixed since, so test exactly this: with the phone full, saving a contact, an amount or a food keeps the form and says "Telefonen er full"; and the app OPENS on a full
   phone (last time WorkManager stopped it: "The file system on the device is in a bad state"): try it with `am force-stop` first, five times, also after a restart of the phone.
   What does it show, does "Krise nå?" work, and are the widgets, the reminders and everything saved in order once there is room again?
+- petter (interrupted): with something typed but not saved, one at a time: go Home and come back; a phone call (`adb emu gsm call 12345678`, then `gsm accept`, `gsm cancel`);
+  another app in front for a minute; the screen off and on; split screen beside another app, wide and narrow; the phone turned; dark mode switched on in the phone; the
+  phone's own text size changed. Then harder: Home, `adb shell am kill no.combwise.lageret` (as Android does when it needs memory), and back from the list of open apps:
+  where does the app open, what is gone, and is anything saved lost? Battery saver on (`adb shell cmd battery unplug`, `adb shell settings put global low_power 1`, `reset` after): do the
+  reminder's times in `dumpsys alarm` still stand? Say for each: kept, lost, or lost with a warning.
+- fatima (a phone in Arabic): the phone reads from right to left. Does the app start in a language that makes sense, and is any screen half turned: arrows, chevrons, rows, the
+  tabs, the ≡, the honeycomb, numbers and dates? Take a picture of every tab, a form, Beredskapslista and "Krise nå?". Then the words: list each Norwegian word or sentence that
+  someone who reads simple Norwegian would not understand, with where it stands and a plainer way to say it, the ones needed in a crisis first.
+- signe (iPhone, time zones): the simulator follows the Mac's clock: `sudo systemsetup -settimezone Asia/Tokyo` (also Pacific/Auckland, America/Los_Angeles, back to
+  Europe/Oslo; `sudo ln -sf /var/db/timezone/zoneinfo/Asia/Tokyo /etc/localtime` if that does nothing). Add food going out today, tomorrow and in a week. Change zone with the
+  app in the background, then open it: does it start itself again and show the right day? Never with a form open: then what is typed must stay. Then the failures: in
+  "Krise nå?" and the shelters without location, printing cancelled, "Del og hent" with a file that isn't one of ours (`xcrun simctl addmedia` a picture, or a text file in Files): is each said where you
+  are looking, in front of the form that is open, and can you go on after?
 - arne (an old phone): Android 8 is old: does everything draw right, is anything slow, cut or empty? The PDF as for hilde above.
 - New in this version, so please look at it on the way, and say whether each worked:
   - A trophy never comes over "Se over" (where a reminder leads), and gives the filled days on Hjem a moment first.
