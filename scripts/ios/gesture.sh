@@ -20,7 +20,7 @@ case "${1:-}" in
     else axe swipe --start-x $x --start-y $((H / 4)) --end-x $x --end-y $((H * 3 / 4)) --duration 0.5 --udid "$UDID"; fi ;;
   back) size; axe gesture swipe-from-left-edge --screen-width "$W" --screen-height "$H" --udid "$UDID" ;;
   dismiss-sheet) size; axe swipe --start-x $((W / 2)) --start-y $((H / 6)) --end-x $((W / 2)) --end-y $((H * 5 / 6)) --duration 0.6 --udid "$UDID" ;;
-  rotate) case "${2:-left}" in left|right) axe rotate "${2:-left}" --udid "$UDID"; sleep 2 ;; *) echo "rotate left or right"; exit 2 ;; esac ;;
+  rotate) case "${2:-left}" in left|right) bash scripts/ios/rotate.sh "${2:-left}"; sleep 2 ;; *) echo "rotate left or right"; exit 2 ;; esac ;;
   enter) axe key 40 --udid "$UDID" ;;
   home) axe button home --udid "$UDID" ;;
   open) xcrun simctl launch "$UDID" "$APP_ID" >/dev/null ;;
