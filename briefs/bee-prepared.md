@@ -53,6 +53,11 @@ Norwegian; quote its text exactly in your report.
   - james (app lock): `adb shell locksettings set-pin 1234` gives the test phone a screen lock. Turn on the lock in the app's
     Settings, close the app by force and open it: it should ask for the phone's lock (type 1234 with `adb shell input text
     1234` and `adb shell input keyevent 66`). Turn it off after, and `adb shell locksettings clear --old 1234`.
+  - mads (moving things): hold the badge with ≡ for a moment, then drag: `adb shell input draganddrop X1 Y1 X2 Y2 2500`. Does the
+    thing follow the finger, is it plain where it will land, and does it land there? With several of one thing, does it ask how
+    many? Swipe a row left for "Take out". Does the list still scroll when the finger starts on a row?
+  - felix (without colours): is every state said by words or a sign too? Look at Beredskap, Lager and "Se over" (See to).
+  - helen (two households): is it always clear whose storage is on the screen? Does anything from one show up in the other?
   - olav, kari, frida: is anything you paid for still locked, or hard to find? Would you say it was worth 79 kr?
   - sara, kari (sharing): "Del og hent" (Share and receive): how far do you get, and is it clear what the other person gets?
   - magnus: on light pages the clock and battery at the top should be dark, on dark pages light, on every tab, page and sheet.

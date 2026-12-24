@@ -605,7 +605,7 @@
     "id": "james",
     "platform": "android",
     "profile": "Retired, 66, American living in Norway, takes two medicines a day, reads slowly, larger text.",
-    "goal": "Never buy Pluss. Add himself with two regular medicines and a first aid kit, find out how long the medicines last, turn on the app lock, and print the medicines page to a PDF.",
+    "goal": "Never buy Pluss. Add himself with two regular medicines and some food and water, fill in two parts of the crisis plan, and print the whole binder with the medicines and the wallet cards to a PDF. Read it as if the power had been out for two days.",
     "locale": "en-US",
     "geo": [
       60.3929,
@@ -790,6 +790,61 @@
       "ios": 18,
       "text_size": "accessibility-extra-large",
       "theme": "dark"
+    }
+  },
+  {
+    "id": "mads",
+    "platform": "android",
+    "profile": "Student, 23, tidy, wants a place for everything, moves things around a lot.",
+    "goal": "Buy Pluss. Make two spots at home (a shelf and the cellar) and the cabin as a place. Add six things and some water, drag them between the spots by their badge, swipe two of them out, move things to the cabin, and set an extra reminder on one.",
+    "locale": "en-GB",
+    "geo": [
+      63.4305,
+      10.3951
+    ],
+    "device": {
+      "name": "Pixel 7, Android 15",
+      "profile": "pixel_7",
+      "android_api": 35,
+      "font_scale": 1,
+      "theme": "dark"
+    }
+  },
+  {
+    "id": "felix",
+    "platform": "android",
+    "profile": "Delivery rider, 27, red-green colour blind, a small cheap phone, slightly larger text, reads Norwegian.",
+    "goal": "Never buy Pluss. Add five things: one past its date, one going out this week, one in three weeks, one far ahead, one with no date. Tell from the screens alone, without the colours, which to deal with first, and deal with them. Say yes to reminders, then turn them off and on again.",
+    "locale": "nb-NO",
+    "geo": [
+      59.9139,
+      10.7522
+    ],
+    "device": {
+      "name": "Small phone, Android 13",
+      "profile": "small_phone",
+      "android_api": 33,
+      "font_scale": 1.15,
+      "theme": "light",
+      "color_filter": "deuteranopia"
+    }
+  },
+  {
+    "id": "helen",
+    "platform": "android",
+    "profile": "Teacher, 47, uses the family tablet for the whole family and for her parents, reads English.",
+    "goal": "Buy Pluss. Choose the Pure style. Set up a family of four, then a second household for her parents with its own storage, and switch between them. Make a shopping list for the parents, finish the trip, and look at the trophies and \"Our year\". Mostly sideways.",
+    "locale": "en-GB",
+    "geo": [
+      60.3929,
+      5.3241
+    ],
+    "device": {
+      "name": "Pixel Tablet, Android 14",
+      "profile": "pixel_tablet",
+      "android_api": 34,
+      "font_scale": 1.15,
+      "theme": "light"
     }
   }
 ]
