@@ -93,6 +93,15 @@ def main(argv=None):
                 f.write(f"0\tscreen\t{out / (nn + '.xml')}\t{w}\t{h}\n")
     except Exception:  # noting the screen must never break seeing it
         pass
+    try:  # what the system says about the clock's colour, for a fault seen only in a real build on Android 14
+        bars = [ln.strip() for ln in adb("shell", "dumpsys", "window", "displays").splitlines()
+                if any(k in ln for k in ("AppearanceRegion{", "mLastAppearance", "mLastStatusBarMode", "mTopFullscreenOpaqueWindowState"))]
+        bars += [ln.strip() for ln in adb("shell", "dumpsys", "activity", "service", "com.android.systemui/.SystemUIService", "LightBarController").splitlines()
+                 if any(k in ln for k in ("StatusBar", "Light", "Dark"))][:12]
+        with (out / "clock.txt").open("a", encoding="utf-8") as f:
+            f.write(nn + " " + " | ".join(bars) + "\n")
+    except Exception:
+        pass
     listed = elements(root, w, h)
     for line in listed:
         print(line)
