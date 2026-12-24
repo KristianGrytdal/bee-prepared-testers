@@ -133,8 +133,35 @@ Norwegian; quote its text exactly in your report.
 - aksel (largest text, small phone): Innstillinger → tekststørrelse → Størst on top of the phone's own. In every popup and sheet, are all the
   buttons in reach, whole, and with their words not cut? Look well at the question about reminders, the date (Lagre and Avbryt), "Flytt",
   "Ta ut", the trophy, "Krise nå?" and the print sheet.
+  Said to be fixed since the last version, so try it well: a popup's buttons (the date, a question, "Flytt") stay in view under what scrolls;
+  a date is never split over two lines; while you type, the field you type in is whole above the keyboard, the title and "Legg til" waiting.
+- hakon (in the middle of it): `adb shell cmd connectivity airplane-mode enable` before the very first start. Count the taps and the seconds from the first
+  screen until you read what to do in a power cut, the emergency numbers, and the nearest shelter: once by skipping all you can, once by answering
+  what you are asked. What stood in the way? Is the red "Krise nå?" easy to find for someone who has never seen the app? Then read each of the
+  situations as if it were happening: is the first thing to do the first thing you read, short enough to act on, and possible with no network and no
+  power? Does anything there need the internet, or ask you to set something up first? Do the links say so when there is no network?
+- randi (the numbers): the official figures the app builds on: 20 litres of water a person for 7 days (so 2.857 a day), and energy a day, 1 MJ = 239 kcal: woman
+  18-50 8.0 MJ, man 18-50 9.9, woman 51-70 7.2, man 51-70 9.0, woman over 70 7.1, man over 70 8.8, girl 4-9 5.75 and boy 4-9 6.19 (averages); pregnant
+  +290 kcal, breastfeeding +1.9 MJ; a dog of 10-25 kg 1.6 litres a day, a cat 0.3. Set up one of each you can (at least a man of 45, a woman of 36 who is
+  pregnant, a girl of 6, a woman of 75, a dog). Work out what 7 days need before you look, then compare with every place the app says it: Hjem, Beredskap's bars,
+  Beredskapslista, the guide's step, a food's form, the water sheet. Then add food by label (e.g. 3 packages of 850 g with 350 kcal per 100 g; one with only protein,
+  fat and carbohydrate, 17/37/17 kJ per gram or 4/9/4 kcal; one drink in ml) and water in odd amounts, and work out the days yourself. Say for each: your number, the app's number, screenshot. Rounding
+  that promises more than there is, is major. Change the goal to 14 days, remove a person, use up a package: does everything follow?
+- geir (just tell me what to buy): one adult couple with a cat, nothing stored. Beredskap → "Handlehjelp": tick every suggestion, make the list, go
+  "shopping" (tick all of it), "Ferdig handlet", then add each thing in Lager as it asks, with sensible dates, taking the numbers it gives. Where it gives no
+  calories, use what a real package would say. Are you then at 7 of 7 days? If not, what is missing, and did the app say so? Is anything suggested odd, too much, hard to buy, or
+  asked for twice (in the list and in Beredskapslista)? Roughly what would it all cost and weigh?
+- birgit (the language): go through every screen, sheet, (i), question and message you can reach: the intro, all four tabs, Beredskapslista with
+  each (i), the advice (all 24 topics), every situation under "Krise nå?", the plan, the packing lists, Innstillinger, "Om appen", the Pluss page. Report spelling, grammar,
+  English turns of phrase, words an ordinary person of 70 would not know, the same thing called two names, a tone that scolds or sells, and sentences one must read twice.
+  Quote each exactly with the screen, and give your better wording. Skip matters of taste. No limit on how many, but the worst ten first.
+- kjell (oh no): set up two people with a medicine each, a contact, part of the plan, eight things with dates. Then, one at a time, remove a person, a pet,
+  a medicine, a contact, a thing, some of a thing, all the water; empty a field and save; close a half-filled form every way there is; answer "Kastet" to the wrong thing in
+  "Se alle datoer"; untick the checklist; bring in the wrong file (`adb push briefs/data/full-home.json /sdcard/Download/`) and say yes. Each time: were you asked first,
+  did the question say what would be lost, and could you get it back (how many taps, and would a man of 71 find the way)? A loss with no warning and no way back is major.
 - arne (an old phone): Android 8 is old: does everything draw right, is anything slow, cut or empty? The PDF as for hilde above.
 - New in this version, so please look at it on the way, and say whether each worked:
+  - A trophy never comes over "Se over" (where a reminder leads), and gives the filled days on Hjem a moment first.
   - Beredskapslista's groups fold (tap a heading), stay folded the next time, and say how much is in place while folded.
   - "Krise nå?" opens on the lock page too, with only the official advice, the emergency numbers and the shelters.
   - The floating "+ Legg til" on Lager waits until something is stored there; until then the dashed places are the way to add.

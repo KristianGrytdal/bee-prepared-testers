@@ -1151,5 +1151,95 @@
       "font_scale": 1.5,
       "theme": "light"
     }
+  },
+  {
+    "id": "hakon",
+    "platform": "android",
+    "profile": "29, got the app from a neighbour an hour into a power cut. Never opened it, stressed, cold, no network.",
+    "goal": "Never buy Pluss. You need help now: find out what to do, who to call and where to go, from the very first time the app is opened, with no network.",
+    "locale": "nb-NO",
+    "geo": [
+      59.2676,
+      10.4076
+    ],
+    "device": {
+      "name": "Pixel 6, Android 15, in a crisis",
+      "profile": "pixel_6",
+      "android_api": 35,
+      "font_scale": 1,
+      "theme": "dark"
+    }
+  },
+  {
+    "id": "randi",
+    "platform": "android",
+    "profile": "56, teaches food and health at a school, checks numbers by hand and trusts nothing she cannot work out herself.",
+    "goal": "Never buy Pluss. Set up a mixed family, store given amounts, and check every number the app shows with your own sums.",
+    "locale": "nb-NO",
+    "geo": [
+      61.1153,
+      10.4662
+    ],
+    "device": {
+      "name": "Pixel 7, Android 14, by the numbers",
+      "profile": "pixel_7",
+      "android_api": 34,
+      "font_scale": 1,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "geir",
+    "platform": "android",
+    "profile": "45, does not want to think: buys exactly what he is told and expects to be done.",
+    "goal": "Buy Pluss early. Buy exactly what the app suggests, add all of it, and see whether you then are ready for 7 days.",
+    "locale": "nb-NO",
+    "geo": [
+      60.7945,
+      11.068
+    ],
+    "device": {
+      "name": "Pixel 6, Android 14, shopping",
+      "profile": "pixel_6",
+      "android_api": 34,
+      "font_scale": 1.15,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "birgit",
+    "platform": "android",
+    "profile": "67, retired Norwegian teacher, reads everything and stops at every clumsy sentence.",
+    "goal": "Never buy Pluss. Read as many of the app's texts as you can, and judge the Norwegian.",
+    "locale": "nb-NO",
+    "geo": [
+      58.97,
+      5.7331
+    ],
+    "device": {
+      "name": "Pixel 7, Android 15, reading",
+      "profile": "pixel_7",
+      "android_api": 35,
+      "font_scale": 1.15,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "kjell",
+    "platform": "android",
+    "profile": "71, presses first and reads after, changes his mind, and wants things back.",
+    "goal": "Never buy Pluss. Remove, change and throw away things by mistake everywhere you can, and try to get each back.",
+    "locale": "nb-NO",
+    "geo": [
+      63.4305,
+      10.3951
+    ],
+    "device": {
+      "name": "Pixel 7, Android 13, regrets",
+      "profile": "pixel_7",
+      "android_api": 33,
+      "font_scale": 1.15,
+      "theme": "dark"
+    }
   }
 ]
