@@ -846,5 +846,41 @@
       "font_scale": 1.15,
       "theme": "light"
     }
+  },
+  {
+    "id": "leif",
+    "platform": "android",
+    "profile": "Carpenter, 51, practical, a folding phone he opens at the kitchen table, larger text, dark mode, reads Norwegian.",
+    "goal": "Buy Pluss. Keep the Bikube style. Make the car a place and pack its list, make a shelf at home, plan a shopping trip from the suggestions and finish it, and put what was bought on the shelf. Open and close the phone halfway through each.",
+    "locale": "nb-NO",
+    "geo": [
+      61.1153,
+      10.4662
+    ],
+    "device": {
+      "name": "Pixel Fold, Android 14",
+      "profile": "pixel_fold",
+      "android_api": 34,
+      "font_scale": 1.3,
+      "theme": "dark"
+    }
+  },
+  {
+    "id": "ruth",
+    "platform": "android",
+    "profile": "Retired vet, 68, a dog and a cat, takes heart medicine every day, a small phone with larger text, dark mode.",
+    "goal": "Buy Pluss. Choose the Pure style. Add yourself (65 or older) with a medicine taken every day, a dog and a cat, food that both eat and food for one, and a medicine for the dog. Then save a copy of everything from \"Share and receive\", remove something, and bring it back from the copy.",
+    "locale": "en-GB",
+    "geo": [
+      59.2181,
+      10.9298
+    ],
+    "device": {
+      "name": "Small phone, Android 15",
+      "profile": "small_phone",
+      "android_api": 35,
+      "font_scale": 1.3,
+      "theme": "dark"
+    }
   }
 ]

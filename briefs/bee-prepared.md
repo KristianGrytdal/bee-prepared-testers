@@ -33,7 +33,7 @@ Norwegian; quote its text exactly in your report.
   - hilde, frida, nora, solveig, mia: turn the tablet on each of the four tabs and on Beredskapslista, the crisis plan, the
     advice, "Krise nå?" and Innstillinger. Two columns sideways, one upright: is anything cut, overlapping, stretched, out of
     order or strangely empty? Is it clear what to read first?
-  - maria: `adb shell cmd device_state print-states` lists the folding phone's states, and `adb shell cmd device_state state <n>`
+  - maria, leif: `adb shell cmd device_state print-states` lists the folding phone's states, and `adb shell cmd device_state state <n>`
     folds and opens it (`state reset` after). Fold it on Home, in Storage and with a half-filled form open. Closed, it should
     look like any phone; open, like a small tablet; also turned.
   - hilde, erik, james (PDF): the crisis plan's last part prints the binder. Choose what to print, press print, and in Android's
@@ -57,6 +57,9 @@ Norwegian; quote its text exactly in your report.
     thing follow the finger, is it plain where it will land, and does it land there? With several of one thing, does it ask how
     many? Swipe a row left for "Take out". Does the list still scroll when the finger starts on a row?
   - felix (without colours): is every state said by words or a sign too? Look at Beredskap, Lager and "Se over" (See to).
+  - ruth (a copy of everything): on the share sheet choose a way that saves it on the phone (Files or Drive may be missing; then
+    `adb shell ls /sdcard/Download`), and pick that file when the app asks. Does it say what will happen before it does it? Is
+    everything back, the medicines and the animals too? Is it clear how many days each animal's food lasts?
   - helen (two households): is it always clear whose storage is on the screen? Does anything from one show up in the other?
   - olav, kari, frida: is anything you paid for still locked, or hard to find? Would you say it was worth 79 kr?
   - sara, kari (sharing): "Del og hent" (Share and receive): how far do you get, and is it clear what the other person gets?
