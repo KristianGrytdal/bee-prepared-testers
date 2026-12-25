@@ -255,6 +255,10 @@ Norwegian; quote its text exactly in your report.
     water to change is called that in a folded group ("1 bør byttes"); on a tablet with large text the popups are wider: are their words all in view?
     And just now: after the date window the food form stays by the date; food bought by weight, with your usual package picked, takes as many packages as it needs; "Dette kjøpte dere" says
     where the things go; a new storage place's button stays at the bottom.
+    Fixed an hour ago, and to be tried hard by nora and tuva: on a low tablet held sideways the keyboard came up while the field had lost its cursor, so what was typed went nowhere, also after
+    turning it while typing. Tap a field ONCE, wait 2 seconds, type: at least 25 first taps, in the food form (from Hjem and from Lager), the crisis plan's writing box, a contact, the shopping list and the
+    search, held sideways and turned halfway. Count: worked / nothing came. Then the other way: press "Ferdig" and Android's back while typing, 10 times: the keyboard must stay away.
+    Everyone: the first page of the intro has a smaller drawing on small or low screens: is all of its text in view now? Choosing a unit leaves you by the amount.
     Known and waiting for Kristian, no need to report: a new medicine saved with none at home, "Spist eller brukt" on "Se over" taking all of them, "Velg alle" taking every group, Giftinformasjonen among the emergency numbers,
     and the scanning's card over the name in "Legg til mat".
 - The (i) buttons measure under 48 dp in the element tree: known, their tap area reaches outside their row. The round "+ Legg til" over the list: known, Kristian decides.
