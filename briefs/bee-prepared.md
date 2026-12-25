@@ -251,6 +251,10 @@ Norwegian; quote its text exactly in your report.
     how many and the date; cans on the shopping list say how large they are; "Legg inn alle, én etter én" is at the top of what you bought; every question before removing says where to
     get it back; an animal without a name is called what it is ("Hund", "Katt 2"). Small phone or large text: is the whole text on the first intro page in view, and the line under the
     price on the Pluss page? Tablet sideways: is there room for the suggestions now?
+    And this evening: moving something with several places to choose from asks how many first, then where; a row swiped aside says in its question that it can be put back;
+    water to change is called that in a folded group ("1 bør byttes"); on a tablet with large text the popups are wider: are their words all in view?
+    Known and waiting for Kristian, no need to report: a new medicine saved with none at home, "Spist eller brukt" on "Se over" taking all of them, "Velg alle" taking every group,
+    and the scanning's card over the name in "Legg til mat".
 - The (i) buttons measure under 48 dp in the element tree: known, their tap area reaches outside their row. The round "+ Legg til" over the list: known, Kristian decides.
 - Straight from the open, unlocked app to the list of open apps, Android shows the running app itself: known, not a leak. What counts: Home first, then the list at once.
 - viggo, and anyone with the app lock on: Android's list of open apps (`adb shell input keyevent KEYCODE_APP_SWITCH`) must show nothing of the app while the lock is on, and the app as it
