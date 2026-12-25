@@ -119,6 +119,7 @@ Norwegian; quote its text exactly in your report.
   code, and it should ask first, then land right); once for a second household. Does back from there lead somewhere sensible? A wrong place is major.
 - einar (well done, on a tablet): as liv above, with animations turned on, but on the tablet, upright and sideways, and in the Ren style (Innstillinger). Turn
   the tablet in the middle of it once. Does a trophy earned while adding on from Hjem come soon after, and not over something being typed?
+  New since: held sideways, the row whose form is open on the right is outlined in the list. Is it plain which one, also in spots, for water, for a pet's things and in the dark?
 - marte (one household, two phones): the other phone is played by files. Set up two people, ten things in storage with dates, a contact and
   part of the plan. "Del og hent" → "Lagre en kopi på telefonen" (Documents works, Download may not): that file is what your partner has. Now change
   things here: eat one, add two, change an amount and a date, remove one, change the contact. Then receive the older file: it should ask to update,
@@ -140,6 +141,8 @@ Norwegian; quote its text exactly in your report.
   what you are asked. What stood in the way? Is the red "Krise nå?" easy to find for someone who has never seen the app? Then read each of the
   situations as if it were happening: is the first thing to do the first thing you read, short enough to act on, and possible with no network and no
   power? Does anything there need the internet, or ask you to set something up first? Do the links say so when there is no network?
+  New since, so try it: in "Krise nå?" the steps that say to call someone have a button right under them (113, 110, 116 117, Giftinformasjonen). Does it open the phone with the
+  right number, is it plain which is for what, and is anything missing?
 - randi (the numbers): the official figures the app builds on: 20 litres of water a person for 7 days (so 2.857 a day), and energy a day, 1 MJ = 239 kcal: woman
   18-50 8.0 MJ, man 18-50 9.9, woman 51-70 7.2, man 51-70 9.0, woman over 70 7.1, man over 70 8.8, girl 4-9 5.75 and boy 4-9 6.19 (averages); pregnant
   +290 kcal, breastfeeding +1.9 MJ; a dog of 10-25 kg 1.6 litres a day, a cat 0.3. Set up one of each you can (at least a man of 45, a woman of 36 who is
@@ -196,14 +199,23 @@ Norwegian; quote its text exactly in your report.
   phone's own text size changed. Then harder: Home, `adb shell am kill no.combwise.lageret` (as Android does when it needs memory), and back from the list of open apps:
   where does the app open, what is gone, and is anything saved lost? Battery saver on (`adb shell cmd battery unplug`, `adb shell settings put global low_power 1`, `reset` after): do the
   reminder's times in `dumpsys alarm` still stand? Say for each: kept, lost, or lost with a warning.
+  Said to be fixed since, so test this first: the phone's text size changed (`adb shell settings put system font_scale 1.3`, then 0.85, 2.0 and back to 1.15) with a form open and
+  half filled in: in the intro, a food, the plan. What is typed must still be there, and every text, button and row must have the new size at once: nothing cut, overlapping or
+  left in the old size, on the form, on the page behind it and on all four tabs. Look closely at pictures before and after. (The typing tool's space can press a button that has
+  the focus: tap the field before you type.)
 - fatima (a phone in Arabic): the phone reads from right to left. Does the app start in a language that makes sense, and is any screen half turned: arrows, chevrons, rows, the
   tabs, the ≡, the honeycomb, numbers and dates? Take a picture of every tab, a form, Beredskapslista and "Krise nå?". Then the words: list each Norwegian word or sentence that
   someone who reads simple Norwegian would not understand, with where it stands and a plainer way to say it, the ones needed in a crisis first.
+  Said to be fixed since, so test this first: the app no longer mirrors itself: everything from left to right as on a Norwegian phone, "116 117" the right way round everywhere (also
+  contacts, the plan, shelters), "Ta ut" there when a row is swiped, the arrows right, amounts and dates in the right order. What is still in Arabic or turned round?
 - signe (iPhone, time zones): the simulator follows the Mac's clock: `sudo systemsetup -settimezone Asia/Tokyo` (also Pacific/Auckland, America/Los_Angeles, back to
   Europe/Oslo; `sudo ln -sf /var/db/timezone/zoneinfo/Asia/Tokyo /etc/localtime` if that does nothing). Add food going out today, tomorrow and in a week. Change zone with the
   app in the background, then open it: does it start itself again and show the right day? Never with a form open: then what is typed must stay. Then the failures: in
   "Krise nå?" and the shelters without location, printing cancelled, "Del og hent" with a file that isn't one of ours (`xcrun simctl addmedia` a picture, or a text file in Files): is each said where you
   are looking, in front of the form that is open, and can you go on after?
+  Without sudo, which you may not use: the zone can be given as the app starts: `xcrun simctl terminate booted no.combwise.lageret; SIMCTL_CHILD_TZ=Asia/Tokyo xcrun simctl launch
+  booted no.combwise.lageret` (also Pacific/Auckland, America/Los_Angeles, Europe/Oslo). Food going out today, tomorrow and in a week: which day does each zone say, on Hjem, Lager,
+  Beredskap and "Se alle datoer"? Is it the right one for the day it is there? Does a date itself ever change?
 - arne (an old phone): Android 8 is old: does everything draw right, is anything slow, cut or empty? The PDF as for hilde above.
 - New in this version, so please look at it on the way, and say whether each worked:
   - A trophy never comes over "Se over" (where a reminder leads), and gives the filled days on Hjem a moment first.
