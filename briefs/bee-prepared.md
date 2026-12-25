@@ -253,7 +253,9 @@ Norwegian; quote its text exactly in your report.
     price on the Pluss page? Tablet sideways: is there room for the suggestions now?
     And this evening: moving something with several places to choose from asks how many first, then where; a row swiped aside says in its question that it can be put back;
     water to change is called that in a folded group ("1 bør byttes"); on a tablet with large text the popups are wider: are their words all in view?
-    Known and waiting for Kristian, no need to report: a new medicine saved with none at home, "Spist eller brukt" on "Se over" taking all of them, "Velg alle" taking every group,
+    And just now: after the date window the food form stays by the date; food bought by weight, with your usual package picked, takes as many packages as it needs; "Dette kjøpte dere" says
+    where the things go; a new storage place's button stays at the bottom.
+    Known and waiting for Kristian, no need to report: a new medicine saved with none at home, "Spist eller brukt" on "Se over" taking all of them, "Velg alle" taking every group, Giftinformasjonen among the emergency numbers,
     and the scanning's card over the name in "Legg til mat".
 - The (i) buttons measure under 48 dp in the element tree: known, their tap area reaches outside their row. The round "+ Legg til" over the list: known, Kristian decides.
 - Straight from the open, unlocked app to the list of open apps, Android shows the running app itself: known, not a leak. What counts: Home first, then the list at once.
