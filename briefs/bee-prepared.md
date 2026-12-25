@@ -230,6 +230,10 @@ Norwegian; quote its text exactly in your report.
   - The newest, so begin here. With large text or a small screen, a form's title and its button step aside while the keyboard is up, so the field you type in is whole: try the name of a
     food, a person, a contact and its phone number, a spot, a line in the plan. Is every letter seen as you type, is it plain how to go on ("Ferdig" brings the button back), and does
     anything jump or stay away afterwards? The phone number: is all of it in view? Two buttons at the bottom of a form: whole, or under one another?
+  - iPhone and iPad: in the number fields of "Legg til mat" (weight, protein, fat) there is only one bar over the keyboard, ours with ‹ › and "Ferdig", and › goes on to the next field.
+    No second bar with "Next".
+  - A trophy never comes up over "Krise nå?" or the shelters: add the first water, answer the question about reminders, go to Hjem and open "Krise nå?" at once, and stay there for ten
+    seconds. It comes when one is back on Hjem or Lager.
   - The shelters: what to do when the map is empty stands above the first one.
   - A trophy never comes over "Se over" (where a reminder leads), and gives the filled days on Hjem a moment first.
   - Beredskapslista's groups fold (tap a heading), stay folded the next time, and say how much is in place while folded.
