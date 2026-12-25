@@ -247,6 +247,12 @@ Norwegian; quote its text exactly in your report.
   - The crisis plan's print sheet: "De nærmeste tilfluktsrommene" as a part to print. Say no to the location once: is it clear what to do?
   - Fill up the water and food so a new day is reached on Hjem: the number turns to honey and fills up with the cells. A pleasure, or in the way?
   - The words in the food form and the shopping suggestions were made simpler. Quote any sentence you had to read twice.
+  - Changed since this afternoon, look at them if you come by: "Fyll inn nå" (Fill in now) should put you in the empty field, ready to type; a suggestion you pick should leave you by
+    how many and the date; cans on the shopping list say how large they are; "Legg inn alle, én etter én" is at the top of what you bought; every question before removing says where to
+    get it back; an animal without a name is called what it is ("Hund", "Katt 2"). Small phone or large text: is the whole text on the first intro page in view, and the line under the
+    price on the Pluss page? Tablet sideways: is there room for the suggestions now?
+- The (i) buttons measure under 48 dp in the element tree: known, their tap area reaches outside their row. The round "+ Legg til" over the list: known, Kristian decides.
+- Straight from the open, unlocked app to the list of open apps, Android shows the running app itself: known, not a leak. What counts: Home first, then the list at once.
 - viggo, and anyone with the app lock on: Android's list of open apps (`adb shell input keyevent KEYCODE_APP_SWITCH`) must show nothing of the app while the lock is on, and the app as it
   is with the lock off. Android 13 and newer: the card empty; screenshots inside the app must still work, as people share them. Try it from several pages, with a sheet open, after
   the lock is turned off and on again, and after the app has been stopped and opened.
