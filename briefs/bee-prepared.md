@@ -226,25 +226,31 @@ Norwegian; quote its text exactly in your report.
   booted no.combwise.lageret` (also Pacific/Auckland, America/Los_Angeles, Europe/Oslo). Food going out today, tomorrow and in a week: which day does each zone say, on Hjem, Lager,
   Beredskap and "Se alle datoer"? Is it the right one for the day it is there? Does a date itself ever change?
 - arne (an old phone): Android 8 is old: does everything draw right, is anything slow, cut or empty? The PDF as for hilde above.
-- New in this version, so please look at it on the way, and say whether each worked:
-  - The newest, so begin here. With large text or a small screen, a form's title and its button step aside while the keyboard is up, so the field you type in is whole: try the name of a
-    food, a person, a contact and its phone number, a spot, a line in the plan. Is every letter seen as you type, is it plain how to go on ("Ferdig" brings the button back), and does
-    anything jump or stay away afterwards? The phone number: is all of it in view? Two buttons at the bottom of a form: whole, or under one another?
-  - iPhone and iPad: in the number fields of "Legg til mat" (weight, protein, fat) there is only one bar over the keyboard, ours with ‹ › and "Ferdig", and › goes on to the next field.
-    No second bar with "Next".
-  - A trophy never comes up over "Krise nå?" or the shelters: add the first water, answer the question about reminders, go to Hjem and open "Krise nå?" at once, and stay there for ten
-    seconds. It comes when one is back on Hjem or Lager.
-  - The shelters: what to do when the map is empty stands above the first one.
-  - A trophy never comes over "Se over" (where a reminder leads), and gives the filled days on Hjem a moment first.
-  - Beredskapslista's groups fold (tap a heading), stay folded the next time, and say how much is in place while folded.
-  - "Krise nå?" opens on the lock page too, with only the official advice, the emergency numbers and the shelters.
-  - The floating "+ Legg til" on Lager waits until something is stored there; until then the dashed places are the way to add.
-  - "Del og hent" can save a copy on the phone, in a folder one picks. On Android the printed binder's PDF is named after itself and the date (not on an iPhone yet).
-  - Reminders that are off can be turned on from the bottom of a thing's own form.
-  - Innstillinger: what Pluss adds to the reminders, in its own frame.
-  - "Se alle datoer": after "Spist eller brukt" or "Kastet", a line in its place with "Angre".
-  - "Skriv ut beredskapsplanen" in Beredskapslista opens the print sheet at once, its button always in view.
-  - When a regular medicine is what holds the days back, filling it up is among the next steps on Hjem (never named there).
+- NEW IN THIS VERSION. This round is about these, so begin with them and do every one your version (free or Pluss) can reach, before your other jobs. For each, say in
+  your report: worked or not, understood at once or not, and what you would rather have had. Look hard at how it is drawn on YOUR screen, text size and theme: anything cut, crooked,
+  crowded, uncentred, hidden by the keyboard or by another button.
+  - "Legg til mat" (Add food), three times, with different foods. The order now: name and how many, the date, what the label says (weight with its unit, protein, fat, carbohydrate,
+    calories; always in view), the reminders, and last "Mer fra etiketten" (More from the label), folded. Is the order right for you with a package in your hand? What is in the way?
+  - The small unit button beside the weight ("g" with an arrow): do you notice it by yourself? Add a carton of milk, 1,5 litres: how did you find out how? Is what it says under the
+    field right? Change the unit after typing the number too.
+  - Suggestions under the name as you type (try "makr", "tunfsik" with the mistake, "ris", and a food you added before): do they help, are they right, do they go away when you leave the
+    name, and do they ever cover something or make the page jump?
+  - Lager's search shows only once there are more than 20 different things, so only for bjorn and testers asked to fill the storage: whole words, parts, spelling mistakes, a place's name.
+  - Remove something in three ways ("Spist eller brukt", "Kastet", "Fjernet": food that has been there under a day has "Fjernet" as its main answer), then find it again: Innstillinger ->
+    "Nylig fjernet" (Settings -> Recently removed). Did you find the page without help? Is each row easy to read, does it say what happened, and does "Legg tilbake" bring back everything
+    (amount, date, place)? With more than 8 things there a search shows: does it find by name, and by "kastet"?
+  - Beredskap (Prepare): the crisis plan has its line right under Beredskapslista's button. Do you see it? Pluss: "Handlehjelp" -> the suggestions: "Velg alle", tick some and take some
+    away: the preview at the bottom shows how many days one would reach. Do you understand that it is a preview, and that the food counts only once it is in Lager?
+    Then a finished shopping trip: on Lager "Legg inn alle, én etter én" for what was bought. Easier than one by one?
+  - Husstand (Household): "Del med husstanden" at the bottom. Is it where you would look for it?
+  - The first page of the intro has "Krise nå?", for someone who gets the app in the middle of one. Try it and come back. Does it get in the way of the others?
+  - The crisis plan's print sheet: "De nærmeste tilfluktsrommene" as a part to print. Say no to the location once: is it clear what to do?
+  - Fill up the water and food so a new day is reached on Hjem: the number turns to honey and fills up with the cells. A pleasure, or in the way?
+  - The words in the food form and the shopping suggestions were made simpler. Quote any sentence you had to read twice.
+- viggo, and anyone with the app lock on: Android's list of open apps (`adb shell input keyevent KEYCODE_APP_SWITCH`) must show nothing of the app while the lock is on, and the app as it
+  is with the lock off. Android 13 and newer: the card empty; screenshots inside the app must still work, as people share them. Try it from several pages, with a sheet open, after
+  the lock is turned off and on again, and after the app has been stopped and opened.
+- Grades: after your score, one line each: "The new things made it better / the same / worse for me, because ...", and "If I had to take one of them away, it would be ...".
 - In your report, after the score: what would lift it to a 9, and what to a 10? At most three things, the one that would help you the most
   first, each from something you met on the way (screenshot numbers). No wish lists: what would make THIS app a 9 for you.
 - If the app ever stops by itself: `adb logcat -b crash -d > results/<persona>/crash.txt` at once, the whole of it, and say what you did just before.
