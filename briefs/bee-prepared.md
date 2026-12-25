@@ -136,6 +136,8 @@ Norwegian; quote its text exactly in your report.
   "Ta ut", the trophy, "Krise nå?" and the print sheet.
   Said to be fixed since the last version, so try it well: a popup's buttons (the date, a question, "Flytt") stay in view under what scrolls;
   a date is never split over two lines; while you type, the field you type in is whole above the keyboard, the title and "Legg til" waiting.
+  Newest, so begin here: the outline round the row that is open has some air above and under its words. Food, water, a thing in a spot, a pet's things, light and dark: is it whole, does it
+  touch or cover its neighbours, and does anything move as it comes?
 - hakon (in the middle of it): `adb shell cmd connectivity airplane-mode enable` before the very first start. Count the taps and the seconds from the first
   screen until you read what to do in a power cut, the emergency numbers, and the nearest shelter: once by skipping all you can, once by answering
   what you are asked. What stood in the way? Is the red "Krise nå?" easy to find for someone who has never seen the app? Then read each of the
@@ -203,11 +205,18 @@ Norwegian; quote its text exactly in your report.
   half filled in: in the intro, a food, the plan. What is typed must still be there, and every text, button and row must have the new size at once: nothing cut, overlapping or
   left in the old size, on the form, on the page behind it and on all four tabs. Look closely at pictures before and after. (The typing tool's space can press a button that has
   the focus: tap the field before you type.)
+  Newest, so begin here: the size changed while the app is in front (the command as above, or the phone's quick settings) must give the layout for large text at once, without leaving the
+  app: at 2.0 on this small phone a sheet's title scrolls away with the form, and with the keyboard up only the form shows, so the field typed in is whole. "Avbryt" and "Lagre
+  endringene", and "Fjern" and "Lagre endringene" on a person and an animal, stand under one another. Then the same by way of the phone's Settings app and back. Then 1.0 again: all as before?
 - fatima (a phone in Arabic): the phone reads from right to left. Does the app start in a language that makes sense, and is any screen half turned: arrows, chevrons, rows, the
   tabs, the ≡, the honeycomb, numbers and dates? Take a picture of every tab, a form, Beredskapslista and "Krise nå?". Then the words: list each Norwegian word or sentence that
   someone who reads simple Norwegian would not understand, with where it stands and a plainer way to say it, the ones needed in a crisis first.
   Said to be fixed since, so test this first: the app no longer mirrors itself: everything from left to right as on a Norwegian phone, "116 117" the right way round everywhere (also
   contacts, the plan, shelters), "Ta ut" there when a row is swiped, the arrows right, amounts and dates in the right order. What is still in Arabic or turned round?
+- trond (is Pluss worth it?): first the free version, for a family of four with a cabin: people, water, some food, Beredskapslista. Note each place you meet Pluss: what does it say you get, do you
+  understand it, does it come at a good moment, does it nag, and is anything locked that ought to be free in an emergency app? Read the Pluss page and write down, before you buy,
+  what you expect and whether you would pay 79 kr. Then press "Kjøp" (a free test purchase on this phone, no money and no account; type no payment details anywhere) and try every
+  single thing on that page. For each: found it, worked, as good as promised, worth how much? What is missing for the price, what would make you tell a friend, and which one thing sells it?
 - signe (iPhone, time zones): the simulator follows the Mac's clock: `sudo systemsetup -settimezone Asia/Tokyo` (also Pacific/Auckland, America/Los_Angeles, back to
   Europe/Oslo; `sudo ln -sf /var/db/timezone/zoneinfo/Asia/Tokyo /etc/localtime` if that does nothing). Add food going out today, tomorrow and in a week. Change zone with the
   app in the background, then open it: does it start itself again and show the right day? Never with a form open: then what is typed must stay. Then the failures: in
