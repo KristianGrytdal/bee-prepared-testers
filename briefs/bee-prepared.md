@@ -226,41 +226,29 @@ Norwegian; quote its text exactly in your report.
   booted no.combwise.lageret` (also Pacific/Auckland, America/Los_Angeles, Europe/Oslo). Food going out today, tomorrow and in a week: which day does each zone say, on Hjem, Lager,
   Beredskap and "Se alle datoer"? Is it the right one for the day it is there? Does a date itself ever change?
 - arne (an old phone): Android 8 is old: does everything draw right, is anything slow, cut or empty? The PDF as for hilde above.
-- NEW IN THIS VERSION. This round is about these, so begin with them and do every one your version (free or Pluss) can reach, before your other jobs. For each, say in
-  your report: worked or not, understood at once or not, and what you would rather have had. Look hard at how it is drawn on YOUR screen, text size and theme: anything cut, crooked,
-  crowded, uncentred, hidden by the keyboard or by another button.
-  - "Legg til mat" (Add food), three times, with different foods. The order now: name and how many, the date, what the label says (weight with its unit, protein, fat, carbohydrate,
-    calories; always in view), the reminders, and last "Mer fra etiketten" (More from the label), folded. Is the order right for you with a package in your hand? What is in the way?
-  - The small unit button beside the weight ("g" with an arrow): do you notice it by yourself? Add a carton of milk, 1,5 litres: how did you find out how? Is what it says under the
-    field right? Change the unit after typing the number too.
-  - Suggestions under the name as you type (try "makr", "tunfsik" with the mistake, "ris", and a food you added before): do they help, are they right, do they go away when you leave the
-    name, and do they ever cover something or make the page jump?
-  - Lager's search shows only once there are more than 20 different things, so only for bjorn and testers asked to fill the storage: whole words, parts, spelling mistakes, a place's name.
-  - Remove something in three ways ("Spist eller brukt", "Kastet", "Fjernet": food that has been there under a day has "Fjernet" as its main answer), then find it again: Innstillinger ->
-    "Nylig fjernet" (Settings -> Recently removed). Did you find the page without help? Is each row easy to read, does it say what happened, and does "Legg tilbake" bring back everything
-    (amount, date, place)? With more than 8 things there a search shows: does it find by name, and by "kastet"?
-  - Beredskap (Prepare): the crisis plan has its line right under Beredskapslista's button. Do you see it? Pluss: "Handlehjelp" -> the suggestions: "Velg alle", tick some and take some
-    away: the preview at the bottom shows how many days one would reach. Do you understand that it is a preview, and that the food counts only once it is in Lager?
-    Then a finished shopping trip: on Lager "Legg inn alle, én etter én" for what was bought. Easier than one by one?
-  - Husstand (Household): "Del med husstanden" at the bottom. Is it where you would look for it?
-  - The first page of the intro has "Krise nå?", for someone who gets the app in the middle of one. Try it and come back. Does it get in the way of the others?
-  - The crisis plan's print sheet: "De nærmeste tilfluktsrommene" as a part to print. Say no to the location once: is it clear what to do?
-  - Fill up the water and food so a new day is reached on Hjem: the number turns to honey and fills up with the cells. A pleasure, or in the way?
-  - The words in the food form and the shopping suggestions were made simpler. Quote any sentence you had to read twice.
-  - Changed since this afternoon, look at them if you come by: "Fyll inn nå" (Fill in now) should put you in the empty field, ready to type; a suggestion you pick should leave you by
-    how many and the date; cans on the shopping list say how large they are; "Legg inn alle, én etter én" is at the top of what you bought; every question before removing says where to
-    get it back; an animal without a name is called what it is ("Hund", "Katt 2"). Small phone or large text: is the whole text on the first intro page in view, and the line under the
-    price on the Pluss page? Tablet sideways: is there room for the suggestions now?
-    And this evening: moving something with several places to choose from asks how many first, then where; a row swiped aside says in its question that it can be put back;
-    water to change is called that in a folded group ("1 bør byttes"); on a tablet with large text the popups are wider: are their words all in view?
-    And just now: after the date window the food form stays by the date; food bought by weight, with your usual package picked, takes as many packages as it needs; "Dette kjøpte dere" says
-    where the things go; a new storage place's button stays at the bottom.
-    Fixed an hour ago, and to be tried hard by nora and tuva: on a low tablet held sideways the keyboard came up while the field had lost its cursor, so what was typed went nowhere, also after
-    turning it while typing. Tap a field ONCE, wait 2 seconds, type: at least 25 first taps, in the food form (from Hjem and from Lager), the crisis plan's writing box, a contact, the shopping list and the
-    search, held sideways and turned halfway. Count: worked / nothing came. Then the other way: press "Ferdig" and Android's back while typing, 10 times: the keyboard must stay away.
-    Everyone: the first page of the intro has a smaller drawing on small or low screens: is all of its text in view now? Choosing a unit leaves you by the amount.
-    Known and waiting for Kristian, no need to report: a new medicine saved with none at home, "Spist eller brukt" on "Se over" taking all of them, "Velg alle" taking every group, Giftinformasjonen among the emergency numbers,
-    and the scanning's card over the name in "Legg til mat".
+- NEW IN THIS VERSION, and the whole point of this round (26 December, three iPhones: ingrid, magnus, emma). None of it has ever been seen on an iPhone. It comes INSTEAD of your goal in
+  personas.json and of the older jobs above (only keep from your goal: free or Pluss, and your text size, theme and language). Budget this round: about 45 actions. Set up quickly (one or two
+  people), then do every point below. For each, say in your report: worked or not, understood at once or not, and what you would rather have had. Look hard at how it is drawn on YOUR screen:
+  anything cut, crooked, crowded, uncentred, hidden by the keyboard, or not to be reached.
+  - Date wheels, our own (day, month and year in one popup, "Velg dato" / "Choose a date"): from "Legg til mat" (Add food). Before you turn anything it should say that nothing is chosen yet, in a dashed frame.
+    Turn each wheel with `bash scripts/ios/gesture.sh swipe X Y1 X Y2` on that wheel's own column (about 80 points at a time; the frame in the middle is what is chosen), and also by tapping a line above or
+    below the middle. Does each stop with a line exactly in the middle? Is the date said under the wheels the one in the frame, and the one saved in the form? Turn to a date that has passed: the frame should
+    change colour and the words say so. Try 31 and then a month with 30 days, and "I dag" (Today).
+    Then in a hurry: swipe a wheel and in the same command press "Lagre" (Save) or ✕ (`... swipe ... && bash scripts/ios/gesture.sh tap X Y`), five times. Does the app ever stop, hang, or save another date than you saw?
+  - The same popup should come everywhere: water, a new regular medicine (on a person, under Husstand / Household) and something in "Annet" (Other). Open it from each. Is it the same, and does the form behind stay as it was?
+  - One food, three packages with different dates: one past its date, one within a week, one next year (add the food with 1 and a date, open it again in Lager, add the rest there and give each its date).
+    Then look at its row in Lager (Storage): it should say how many of them are past their date, and then the next date. Do you understand at a glance what is wrong and what is fine? Then all of them past their date, then
+    one single thing going out today. Is any of it cut, or misleading?
+  - A thing opened again in Lager: the top of the form (its name, the group under it, ✕), and "Antall" (Amount) as a wide row with − and + at its ends. Does it look finished? Hold + for two seconds. Is "Fjern"/"Ta ut" easy to find
+    without being pressed by mistake?
+  - "Påminnelse ved utløp" (Expiry reminder) at the bottom of a food's form: read it once. Say in your own words when the phone will tell you something, and how often. Were you sure? (Meant: every Monday at 10 in the
+    last two weeks before the date, and with Pluss one extra if you want it.)
+  - magnus (Pluss): Innstillinger → Påminnelser → "Endre" beside the time: a day, and the time on the wheels. Choose Thursday 18:35, close the sheet, look: is it what stands there? Then the extra reminder on one food.
+    Do the date wheels and this sheet in both styles (Bikube and Ren), light and dark. Last, say no to notifications when asked, and follow what the app then tells you to do: where does "Åpne innstillinger" take you?
+  - ingrid: the wheels, the amount row and the popup's buttons with your very large text: is the whole date in view, are both "Avbryt" and "Lagre" in reach, is any word split? Then the shelters: say no to the location once,
+    and follow what the app then tells you to do.
+  - emma: choose the Pure style. Everything above in English: is every date written as an English person would, and is any Norwegian left? Then put two foods in Storage and find one again after removing it (Settings → Recently removed).
+  - If there is time left: swipe a row in Lager to the left for "Ta ut" (Take out), and scroll the list with a finger that starts on a row.
 - The (i) buttons measure under 48 dp in the element tree: known, their tap area reaches outside their row. The round "+ Legg til" over the list: known, Kristian decides.
 - Straight from the open, unlocked app to the list of open apps, Android shows the running app itself: known, not a leak. What counts: Home first, then the list at once.
 - viggo, and anyone with the app lock on: Android's list of open apps (`adb shell input keyevent KEYCODE_APP_SWITCH`) must show nothing of the app while the lock is on, and the app as it
